@@ -1,8 +1,18 @@
 #k-means and k-medoids
+
+This software is a new version of <a href="http://www.math.le.ac.uk/people/ag153/homepage/KmeansKmedoids/Kmeans_Kmedoids.html">applet</a>. There are two main differences:
+
+1. New version is not applet and does not have corresponding restriction. For example, new version can save figure in several graphic formats.
+
+1. New version support Manhattan distance and one additional algorithm for k-medoids.
+
+To use software download and start file KMeansKMedoids.jar.<br>
+To get source codes download file source.zip
+
 ##Content
 
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L1"><b>_k_-means</a><br>
-<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L2"><b>_k_-medoids</a>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L2"><b>_k_-medoids</a><br>
 
 
 ##<a name="L1"><a href="http://en.wikipedia.org/wiki/K-means_clustering#Standard_algorithm">_k_-means standard algorithm</a>
