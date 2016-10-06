@@ -1,0 +1,1 @@
+It is start of k-means and k-medoids
