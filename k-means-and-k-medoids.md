@@ -49,8 +49,7 @@ q
 
 
 
-##<a name="L1"><a href="http://en.wikipedia.org/wiki/K-means_clustering#Standard_algorithm">_k_-means
-standard algorithm</a>
+##<a name="L1"><a href="http://en.wikipedia.org/wiki/K-means_clustering#Standard_algorithm">_k_-means standard algorithm</a>
 
 
 ##<a name="L2"></a><a href="http://en.wikipedia.org/wiki/K-medoids">_k_-medoids</a>
