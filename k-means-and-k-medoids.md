@@ -1,8 +1,50 @@
 #k-means and k-medoids
 ##Content
 
-###<a href="http://www.math.le.ac.uk/people/ag153/homepage/KmeansKmedoids/Kmeans_Kmedoids.html#L1">K-means</a>
+###<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L1">K-means</a>
 
+
+q
+
+q
+
+
+q
+
+q
+
+q
+
+
+q
+
+q
+
+q
+
+q
+
+q
+
+q
+
+q
+
+q
+
+q
+
+q
+
+q
+
+q
+
+q
+
+q
+
+q
 
 
 
