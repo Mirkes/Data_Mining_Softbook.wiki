@@ -31,3 +31,18 @@ The algorithm is deemed to have converged when the assignments no longer change.
 The <b><i>k</i>-medoids algorithm</b> is a <a href="http://en.wikipedia.org/wiki/Data_clustering">clustering</a> <a href="http://en.wikipedia.org/wiki/Algorithm">algorithm</a> related to the <a href="http://en.wikipedia.org/wiki/K-means"><i>k</i>-means</a> algorithm and the <a href="https://www.cs.cmu.edu/~yaser/ModeSeekingByMedoidShifts_SheikhKhanKanade2007.pdf">medoidshift algorithm.</a> Both the <i>k</i>-means and <i>k</i>-medoids algorithms are partition (breaking the dataset up into groups). <i>K</i>-means attempts to minimize the total <a href="http://en.wikipedia.org/wiki/Mean_square_error">squared error</a> for Euclidean distance or <a href="https://en.wikipedia.org/wiki/Average_absolute_deviation"> mean average deviation</a> for Manhattan distance, while <i>k</i>-medoids minimizes the sum of dissimilarities between points labeled to be in a cluster and a point designated as the center of that cluster. In contrast to the <i>k</i>-means algorithm, <i>k</i>-medoids chooses data points as centers (<a href="http://en.wikipedia.org/wiki/Medoids" title="Medoids">medoids</a> or exemplars).
 
 <i>K</i>-medoids is also a partitioning technique of clustering that clusters the data set of <i>n</i> objects into <i>k</i> clusters with <i>k</i> known <i>a priori</i>. A useful tool for determining <i>k</i> is the <a href="http://en.wikipedia.org/wiki/Silhouette_(clustering)" >silhouette</a>.
+
+It could be more robust to noise and outliers as compared to <a href="http://en.wikipedia.org/wiki/K-means"><i>k</i>-means</a> because it minimizes a sum of general pairwise dissimilarities instead of a sum of squared Euclidean distances or sum of Manhattan distances. The possible choice of the dissimilarity function is very rich but in our applet we used the Euclidean distance or Manhattan distance.</p>
+
+A <a href="http://en.wikipedia.org/wiki/Medoid" title="Medoid">medoid</a> of a finite dataset is a data point from this set, whose average dissimilarity to all the data points is minimal i.e. it is the most centrally located point in the set.
+
+The most common realisation of <i>k</i>-medoid clustering is the <b>Partitioning Around Medoids (PAM)</b> algorithm and is as follows:
+
+<ol>
+<li><b>Initialize</b>: randomly select <i>k</i> of the <i>n</i> data points as the medoids </li>
+<li><b>Assignment step</b>: Associate each data point to the closest medoid. </li>
+<li><b>Update step</b>: For each medoid <i>m</i> randomly select data point <i>o</i> associated to <i>m</i>, swap <i>m</i> and <i>o</i> and compute the total cost of the configuration (that is, the average dissimilarity of <i>o</i> to all the data points associated to <i>m</i>). If total cost for new centroid is less then remember it.</li>
+</ol>
+
+Another approach for Euclidean distance is usage of <a href="http://en.wikipedia.org/wiki/Voronoi_diagram"><b>Voronoi diagram</a>. In this case the best new medoid is the data point <i>o</i> associated to <i>m</i> and with minimal distance to the mean of all points associated to <i>m</i>.
+
