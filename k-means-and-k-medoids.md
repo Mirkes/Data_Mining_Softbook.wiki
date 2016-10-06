@@ -44,5 +44,5 @@ The most common realisation of <i>k</i>-medoid clustering is the <b>Partitioning
 <li><b>Update step</b>: For each medoid <i>m</i> randomly select data point <i>o</i> associated to <i>m</i>, swap <i>m</i> and <i>o</i> and compute the total cost of the configuration (that is, the average dissimilarity of <i>o</i> to all the data points associated to <i>m</i>). If total cost for new centroid is less then remember it.</li>
 </ol>
 
-Another approach for Euclidean distance is usage of <a href="http://en.wikipedia.org/wiki/Voronoi_diagram"><b>Voronoi diagram</a>. In this case the best new medoid is the data point <i>o</i> associated to <i>m</i> and with minimal distance to the mean of all points associated to <i>m</i>.
+Another approach for Euclidean distance is usage of <a href="http://en.wikipedia.org/wiki/Voronoi_diagram"><b>Voronoi diagram</a>. In this case the best new medoid is the data point <i>o</i> associated to <i>m</i> which hasthe minimal distance to the mean of all points associated to <i>m</i>.
 
