@@ -1,0 +1,1 @@
+It is introduction for k-means and k-medoids
