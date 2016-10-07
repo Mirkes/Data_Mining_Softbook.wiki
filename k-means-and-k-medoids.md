@@ -13,6 +13,12 @@ To get source codes download file source.zip
 
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L1"><b>_k_-means</a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L2"><b>_k_-medoids</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L3"><b>Brief user guide</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L4"><b>&nbsp;&nbsp;&nbsp;&nbsp;Menu panel "Data set"</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L5"><b>&nbsp;&nbsp;&nbsp;&nbsp;Menu panel "Execution"</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L6"><b>&nbsp;&nbsp;&nbsp;&nbsp;Menu panel "History viewer"</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L7"><b>&nbsp;&nbsp;&nbsp;&nbsp;Menu panel "Save/Load"</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L8"><b>&nbsp;&nbsp;&nbsp;&nbsp;Button "Save figure"</a>
 
 
 ##<a name="L1"><a href="http://en.wikipedia.org/wiki/K-means_clustering#Standard_algorithm">_k_-means standard algorithm</a>
@@ -57,4 +63,17 @@ The most common realisation of <i>k</i>-medoid clustering is the <b>Partitioning
 Repeat alternating steps 2 and 3 until there is no change in the assignments.
 
 Another approach for Euclidean distance is usage of <a href="http://en.wikipedia.org/wiki/Voronoi_diagram"><b>Voronoi diagram</a>. In this case the best new medoid is the data point <i>o</i> associated to <i>m</i> which hasthe minimal distance to the mean of all points associated to <i>m</i>.
+
+##<a name="L3"></a>Brief user guide##
+
+
+<table border=0><tr><td width=50%><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/kmeansMain.png" /></td> <td>
+The software contains four menu panels (top left), University of Leicester label (top right), work desk (center), the label of the Attribution 3.0 Creative Commons publication license (bottom left) and button "Save figure" (bottom right).<br><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L4"><b>Menu panel "Data set"</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L5"><b>Menu panel "Execution"</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L6"><b>Menu panel "History viewer"</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L7"><b>Menu panel "Save/Load"</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L8"><b>Button "Save figure"</a>
+</td></tr></table>
+
 
