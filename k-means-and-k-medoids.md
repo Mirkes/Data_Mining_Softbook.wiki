@@ -81,16 +81,15 @@ To read the Creative Commons publication license click on the bottom license pan
 
 ##<a name="L4"></a>"Data set"##
 
-<table><tbody><tr><td width=300>
+<table><tbody><tr><td width=400>
 <img border="0" src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/kmeansDataset.png">
   </td><td>
 The first menu panel allows you to create and edit the data set. Every data point is displayed as a small circle on the work desk.
-
-The left part of the Data set panel contains two grey rectangles. This area is not used in this software.
 </td>
  </tr>
 </tbody></table>
 
+The left part of the Data set panel contains two grey rectangles. This area is not used in this software.
 
 The right part of the Data set panel contains six buttons. The first three buttons change the type of cursor brush.
 
@@ -106,4 +105,18 @@ When you press the "Random" button several points are added on the work desk. Th
 
 The button "Erase all" fully clears the work desk. It removes all kinds of object: data points, centroids, test results, maps and so on.
 
+##<a name="L5"></a>"Execution"##
+
+<table><tbody><tr><td width=400>
+<img border="0" src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/kmeansExecution.png">
+  </td><td>The second menu panel "Execution", is designed to initiate centroids and to learn models.
+</td>
+ </tr>
+</tbody></table>
+
+The leftmost part indicates the colour for next added centroid. The user can not select centroid’s colour.
+
+The next part of the menu panel indicates the number of centroids, which can be added to the work desk.
+
+<img border="0" src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/kmeansShapes.png"> There are two kinds of centroids: _k_-means centroids are four-ray stars and _k_-medoids centroids are nine-ray stars.
 
