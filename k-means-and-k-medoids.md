@@ -82,9 +82,28 @@ To read the Creative Commons publication license click on the bottom license pan
 ##<a name="L4"></a>"Data set"##
 
 <table><tbody><tr><td>
-<img border="0" width="300" src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/kmeansDataset.png">
-  </td><td></td>
+<img border="0" width=300 src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/kmeansDataset.png">
+  </td><td>
+The first menu panel allows you to create and edit the data set. Every data point is displayed as a small circle on the work desk.
+
+The left part of the Data set panel contains two grey rectangles. This area is not used in this software.
+</td>
  </tr>
 </tbody></table>
+
+
+The right part of the Data set panel contains six buttons. The first three buttons change the type of cursor brush.
+
+The button "One point" switches the brush to add single points. Every mouse click on the work desk will add a point to the data set.
+
+The button "Scatter" allows you to add several points by one mouse click. You can choose the number of added points in the "Number of points" spinner in the middle part of the menu panel. Points are scattered randomly in a circle whose radius is determined by the slider "Caliber" in the middle part of the menu panel.
+
+The button "Erase" switches the mouse cursor in the eraser. When you click the eraser mouse cursor on the work desk, all points, whose centres are covered by the cursor, are removed from the work desk.
+
+The button "Select" is not used in this software
+
+When you press the "Random" button several points are added on the work desk. The number of points is defined by the "Number of points" spinner. The locations of new points are generated randomly on whole work desk.
+
+The button "Erase all" fully clears the work desk. It removes all kinds of object: data points, centroids, test results, maps and so on.
 
 
