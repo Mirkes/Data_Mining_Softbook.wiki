@@ -120,3 +120,11 @@ The next part of the menu panel indicates the number of centroids, which can be 
 
 <img border="0" src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/kmeansShapes.png"> There are two kinds of centroids: _k_-means centroids are four-ray stars and _k_-medoids centroids are nine-ray stars.
 
+You can add centroids by the "Random centroid" button, or by clicking on a data point. Both centroids (k-means and k-medoids) are initialised simultaneously at the same data point.
+
+The "Erase centroids" button allows you to remove ALL centroids.
+
+Before you can see the results, you should press the "Learn" button.
+
+After learning you can look at the results. If you want to edit centroids or the data set you should press the button "Unlearn".
+
