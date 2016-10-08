@@ -131,8 +131,8 @@ After learning you can look at the results. If you want to edit centroids or the
 ##<a name="L6"></a>"History viewer"##
 
 <table><tbody><tr><td width=400>
-<img border="0" src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/kmeansHViewerpng">
-  </td><td>The third menu panel "View learning history" is needed to view the learning results. In the left top corner of the panel the number of steps is indicated that was needed to learn both models, and the number of the step showed in the work desk.
+<img border="0" src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/kmeansHViewer.png">
+  </td><td>The third menu panel "History viewer" is needed to view the learning results. 
 </td>
  </tr>
 </tbody></table>
@@ -146,3 +146,34 @@ K-means (show k-medoids centroids) - the data set is coloured in accordance with
 K-medoids only - the data set is coloured in accordance with k-medoids results. K-means centroids are not displayed.
 
 K-medoids (show k-means centroids) - the data set is coloured in accordance with k-medoids results. Both groups of centroids are displayed.
+
+The right part of menu panel display a name of algorithm step in the top row; number of current step ant total number of steps in the second row and value of goodness of fit criterion in the third row. Value of goodness of fit criterion is 
+<table><tr><td width=75%>
+sum of squared distances from the each data point to the nearest centroid
+</td><td>for Euclidean distance
+</td></tr>
+<tr><td>
+sum of distances from the each data point to the nearest centroid
+</td><td>for Manhattan distance
+</td></tr></table>
+
+The bottom row of the right part of panel contains six buttons. The leftmost button shows the first step. The second button moves to the previous step. The third button starts the slide show with some delay between steps. It goes always from the current step to the last one. During slide show the same button becomes a button stop. The fourth button moves to the next step. The fifth button shows the last step. The rightmost button allow to specify delay between slides. This delay can be selected between 10ms and 5s.
+
+##<a name="L7"></a>"Save/Load"##
+
+<table><tbody><tr><td width=400>
+<img border="0" src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/kmeansSaveLoad.png">
+  </td><td>The last menu panel "Save/Load" provide a capability to save formed figures into text files and load a previously saved text files into software.
+</td>
+ </tr>
+</tbody></table>
+
+##<a name="L8"></a>Button "Save figures"##
+
+This button allow saving of current state of work desk into graphic file. There are four formats to save figure:
+
+jpg - Joint Photographic Experts Group<br>
+png - Portable Network Graphics<br>
+gif - Graphics Interchange Format<br>
+eps - Encapsulated PostScript
+
