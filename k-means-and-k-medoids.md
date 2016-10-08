@@ -76,4 +76,16 @@ The software contains four menu panels (top left), University of Leicester label
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L8"><b>Button "Save figure"</a>
 </td></tr></table>
 
+To visit the web-site of the University of Leicester click on the University of Leicester logo.
+
+To read the Creative Commons publication license click on the bottom license panel.
+
+<table><tbody><tr><td>
+<img border="0" width="104" height="75" src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/kmeansВфефыуе.png">
+  </td>
+ </tr>
+</tbody></table>
+
+##<a name="L4"></a>"Data set"##
+
 
