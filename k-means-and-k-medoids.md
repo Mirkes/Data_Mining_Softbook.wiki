@@ -66,7 +66,6 @@ Another approach for Euclidean distance is usage of <a href="http://en.wikipedia
 
 ##<a name="L3"></a>Brief user guide##
 
-
 <table border=0><tr><td width=50%><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/kmeansMain.png" /></td> <td>
 The software contains four menu panels (top left), University of Leicester label (top right), work desk (center), the label of the Attribution 3.0 Creative Commons publication license (bottom left) and button "Save figure" (bottom right).<br><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L4"><b>Menu panel "Data set"</a><br>
@@ -80,12 +79,12 @@ To visit the web-site of the University of Leicester click on the University of 
 
 To read the Creative Commons publication license click on the bottom license panel.
 
+##<a name="L4"></a>"Data set"##
+
 <table><tbody><tr><td>
-<img border="0" width="104" height="75" src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/kmeansВфефыуе.png">
-  </td>
+<img border="0" width="300" src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/kmeansDataset.png">
+  </td><td></td>
  </tr>
 </tbody></table>
-
-##<a name="L4"></a>"Data set"##
 
 
