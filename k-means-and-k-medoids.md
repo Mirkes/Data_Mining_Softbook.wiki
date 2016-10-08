@@ -81,8 +81,8 @@ To read the Creative Commons publication license click on the bottom license pan
 
 ##<a name="L4"></a>"Data set"##
 
-<table><tbody><tr><td>
-<img border="0" width=300 src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/kmeansDataset.png">
+<table><tbody><tr><td width=300>
+<img border="0" src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/kmeansDataset.png">
   </td><td>
 The first menu panel allows you to create and edit the data set. Every data point is displayed as a small circle on the work desk.
 
