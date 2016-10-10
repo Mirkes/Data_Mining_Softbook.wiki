@@ -6,8 +6,8 @@ This software is a new version of <a href="http://www.math.le.ac.uk/people/ag153
 
 1. New version support Manhattan distance and one additional algorithm for k-medoids.
 
-To use software download and start file KMeansKMedoids.jar.<br>
-To get source codes download file source.zip
+To use software download and start file <a href="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/kmeans/KMeansKMedoids.jar">KMeansKMedoids.jar.</a><br>
+To get source codes download file <a href="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/kmeans/source.zip">source.zip</a>
 
 ##Content
 
