@@ -1,13 +1,13 @@
 #k-means and k-medoids
 
-This software is a new version of <a href="http://www.math.le.ac.uk/people/ag153/homepage/KmeansKmedoids/Kmeans_Kmedoids.html">applet</a>. There are two main differences:
+This software is a new version of <a href="http://www.math.le.ac.uk/people/ag153/homepage/KmeansKmedoids/Kmeans_Kmedoids.html"><b>applet</a>. There are two main differences:
 
 1. New version is not applet and does not have corresponding restriction. For example, new version can save figure in several graphic formats.
 
 1. New version support Manhattan distance and one additional algorithm for k-medoids.
 
-To use software download and start file <a href="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/kmeans/KMeansKMedoids.jar">KMeansKMedoids.jar.</a><br>
-To get source codes download file <a href="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/kmeans/source.zip">source.zip</a>
+To use software download and start file <a href="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/kmeans/KMeansKMedoids.jar"><b>KMeansKMedoids.jar.</a><br>
+To get source codes download file <a href="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/kmeans/source.zip"><b>source.zip</a>
 
 ##Content
 
@@ -23,7 +23,7 @@ To get source codes download file <a href="https://github.com/Mirkes/Data_Mining
 
 ##<a name="L1"><a href="http://en.wikipedia.org/wiki/K-means_clustering#Standard_algorithm">_k_-means standard algorithm</a>
 
-The most common algorithm uses an iterative refinement technique. Due to its ubiquity it is often called the <b><i>k</i>-means algorithm</b>; it is also referred to as <b><a href="http://en.wikipedia.org/wiki/Lloyd%27s_algorithm" title="Lloyd&#39;s algorithm">Lloyd's algorithm</a></b>, particularly in the computer science community.
+The most common algorithm uses an iterative refinement technique. Due to its ubiquity it is often called the <b><i>k</i>-means algorithm</b>; it is also referred to as <a href="http://en.wikipedia.org/wiki/Lloyd%27s_algorithm" title="Lloyd&#39;s algorithm"><b>Lloyd's algorithm</a>, particularly in the computer science community.
 
 Current version of software support two distances: <a href="https://en.wikipedia.org/wiki/Euclidean_distance"><b>Euclidean distance</a> or <b>L<sub>1</sub></b> and <a href="https://en.wikipedia.org/wiki/Taxicab_geometry"><b>Manhattan distance</a> or <b>L<sub>2</sub></b>.
 
@@ -40,17 +40,17 @@ Calculate the new <a href="https://en.wikipedia.org/wiki/Median"><b>medians</a> 
 
 The algorithm is deemed to have converged when the assignments no longer change.
 
-<i>K</i>-means is a classical partitioning technique of clustering that clusters the data set of <i>n</i> objects into <i>k</i> clusters with <i>k</i> known <i>a priori</i>. A useful tool for determining <i>k</i> is the <a href="http://en.wikipedia.org/wiki/Silhouette_(clustering)">silhouette</a>.
+<i>K</i>-means is a classical partitioning technique of clustering that clusters the data set of <i>n</i> objects into <i>k</i> clusters with <i>k</i> known <i>a priori</i>. A useful tool for determining <i>k</i> is the <a href="http://en.wikipedia.org/wiki/Silhouette_(clustering)"><b>silhouette</a>.
 
 ##<a name="L2"></a><a href="http://en.wikipedia.org/wiki/K-medoids">_k_-medoids</a>
 
-The <b><i>k</i>-medoids algorithm</b> is a <a href="http://en.wikipedia.org/wiki/Data_clustering">clustering</a> <a href="http://en.wikipedia.org/wiki/Algorithm">algorithm</a> related to the <a href="http://en.wikipedia.org/wiki/K-means"><i>k</i>-means</a> algorithm and the <a href="https://www.cs.cmu.edu/~yaser/ModeSeekingByMedoidShifts_SheikhKhanKanade2007.pdf">medoidshift algorithm.</a> Both the <i>k</i>-means and <i>k</i>-medoids algorithms are partition (breaking the dataset up into groups). <i>K</i>-means attempts to minimize the total <a href="http://en.wikipedia.org/wiki/Mean_square_error">squared error</a> for Euclidean distance or <a href="https://en.wikipedia.org/wiki/Average_absolute_deviation"> mean average deviation</a> for Manhattan distance, while <i>k</i>-medoids minimizes the sum of dissimilarities between points labeled to be in a cluster and a point designated as the center of that cluster. In contrast to the <i>k</i>-means algorithm, <i>k</i>-medoids chooses data points as centers (<a href="http://en.wikipedia.org/wiki/Medoids" title="Medoids">medoids</a> or exemplars).
+The <b><i>k</i>-medoids algorithm</b> is a <a href="http://en.wikipedia.org/wiki/Data_clustering"><b>clustering</a> <a href="http://en.wikipedia.org/wiki/Algorithm">algorithm</a> related to the <a href="http://en.wikipedia.org/wiki/K-means"><b><i>k</i>-means</a> algorithm and the <a href="https://www.cs.cmu.edu/~yaser/ModeSeekingByMedoidShifts_SheikhKhanKanade2007.pdf"><b>medoidshift algorithm.</a> Both the <i>k</i>-means and <i>k</i>-medoids algorithms are partition (breaking the dataset up into groups). <i>K</i>-means attempts to minimize the total <a href="http://en.wikipedia.org/wiki/Mean_square_error"><b>squared error</a> for Euclidean distance or <a href="https://en.wikipedia.org/wiki/Average_absolute_deviation"><b> mean average deviation</a> for Manhattan distance, while <i>k</i>-medoids minimizes the sum of dissimilarities between points labeled to be in a cluster and a point designated as the center of that cluster. In contrast to the <i>k</i>-means algorithm, <i>k</i>-medoids chooses data points as centers (<a href="http://en.wikipedia.org/wiki/Medoids" title="Medoids">medoids</a> or exemplars).
 
-<i>K</i>-medoids is also a partitioning technique of clustering that clusters the data set of <i>n</i> objects into <i>k</i> clusters with <i>k</i> known <i>a priori</i>. A useful tool for determining <i>k</i> is the <a href="http://en.wikipedia.org/wiki/Silhouette_(clustering)" >silhouette</a>.
+<i>K</i>-medoids is also a partitioning technique of clustering that clusters the data set of <i>n</i> objects into <i>k</i> clusters with <i>k</i> known <i>a priori</i>. A useful tool for determining <i>k</i> is the <a href="http://en.wikipedia.org/wiki/Silhouette_(clustering)" ><b>silhouette</a>.
 
-It could be more robust to noise and outliers as compared to <a href="http://en.wikipedia.org/wiki/K-means"><i>k</i>-means</a> because it minimizes a sum of general pairwise dissimilarities instead of a sum of squared Euclidean distances or sum of Manhattan distances. The possible choice of the dissimilarity function is very rich but in our applet we used the Euclidean distance or Manhattan distance.</p>
+It could be more robust to noise and outliers as compared to <a href="http://en.wikipedia.org/wiki/K-means"><b><i>k</i>-means</a> because it minimizes a sum of general pairwise dissimilarities instead of a sum of squared Euclidean distances or sum of Manhattan distances. The possible choice of the dissimilarity function is very rich but in our applet we used the Euclidean distance or Manhattan distance.</p>
 
-A <a href="http://en.wikipedia.org/wiki/Medoid" title="Medoid">medoid</a> of a finite dataset is a data point from this set, whose average dissimilarity to all the data points is minimal i.e. it is the most centrally located point in the set.
+A <a href="http://en.wikipedia.org/wiki/Medoid" title="Medoid"><b>medoid</a> of a finite dataset is a data point from this set, whose average dissimilarity to all the data points is minimal i.e. it is the most centrally located point in the set.
 
 The most common realisation of <i>k</i>-medoid clustering is the <b>Partitioning Around Medoids (PAM)</b> algorithm and is as follows:
 
