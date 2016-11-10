@@ -1,6 +1,6 @@
 #KNN and potential energy
 
-This software is a new version of <a href="http://http://www.math.le.ac.uk/people/ag153/homepage/KNN/KNN3.html"><b>applet</a>. There are two main differences:
+This software is a new version of <a href="http://www.math.le.ac.uk/people/ag153/homepage/KNN/KNN3.html"><b>applet</a>. There are two main differences:
 
 1. New version is not applet and does not have corresponding restriction. For example, new version can save figure in several graphic formats.
 
