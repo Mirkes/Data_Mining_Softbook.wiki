@@ -10,3 +10,9 @@ To use software download and start file <a href="https://github.com/Mirkes/Data_
 To get source codes download file <a href="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/knn/source.zip"><b>source.zip</a>
 
 ##Content
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L1"><b>Algorithms</b></a><br>
+
+
+<b><i>To start, create training examples of several classes (several colors).</b>
+
+##<a name="L1">Algorithms</a>
