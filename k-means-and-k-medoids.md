@@ -9,6 +9,8 @@ This software is a new version of <a href="http://www.math.le.ac.uk/people/ag153
 To use software download and start file <a href="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/kmeans/KMeansKMedoids.jar"><b>KMeansKMedoids.jar.</a><br>
 To get source codes download file <a href="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/kmeans/source.zip"><b>source.zip</a>
 
+<b>Please cite as: E.M. Mirkes, _k_-means and _k_-medoids, University of Leicester, 2016 </b>
+
 ##Content
 
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L1"><b>_k_-means</a><br>
