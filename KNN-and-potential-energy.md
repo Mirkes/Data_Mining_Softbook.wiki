@@ -27,4 +27,11 @@ Classification is a supervised procedure, i.e. a procedure that learns to classi
 
 ##<a name="L3"></a><a href="http://en.wikipedia.org/wiki/KNN#Algorithm">K-nearest neighbor algorithm (kNN)</a>##
 
+The training phase of the algorithm consists only of storing the feature vectors and class labels of the training samples.
+
+In the classification phase, _k_ is a user-defined constant, and an unlabelled vector (a query or test point) is classified by assigning the label which is most frequent among the _k_ training samples nearest to that query point.
+
+Usually <a href="http://en.wikipedia.org/wiki/Euclidean_distance" title="Euclidean distance"><b>Euclidean distance</a> is used as the distance metric; however this is only applicable to <a href="http://en.wikipedia.org/wiki/Continuous_variable" title="Continuous variable"><b>continuous variables</a>. In cases such as text classification, another metric such as the <b>overlap metric</b> (or <a href="http://en.wikipedia.org/wiki/Hamming_distance" title="Hamming distance"><b>Hamming distance</a>) can be used.
+
+
 
