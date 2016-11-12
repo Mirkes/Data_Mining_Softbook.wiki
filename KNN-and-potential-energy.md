@@ -49,10 +49,36 @@ KNN can be considered as a special case of a <a href="http://en.wikipedia.org/wi
 
 ##<a name="L4"></a> Potential Energy##
 
-Let the labelled training examples for all classes be given. For each (<i>i</i><sup>th</sup>) class we construct a function ("potential energy") <i>U<sub>i</sub></i>(<i>x</i>) in the dataspace. Point <i>x</i> belongs to the class with the highest energy <i>U<sub>i</sub></i>(<i>x</i>) at this point. The potential energy <i>U<sub>i</sub></i>(<i>x</i>) is a sum of the terms <i>f</i>(<i>x-y</i>) for all training examples <i>y</i> of the <i>i</i>,sup>th</sup> class: the training examples <i>y</i> "attract" point <i>x</i> with the interaction potential <i>f</i>. The possible choice of the potential function <i>f</i>(<i>x-y</i>) is very rich. For example, it might be the <a href="http://en.wikipedia.org/wiki/Normal_distribution" title="Normal distribution"><b>Normal distribution</a> <i>const&times;</i>exp(-||<i>x-y</i>||<sup>2</sup>/(2&sigma;<sup>2</sup>)), the generalized <a href="https://en.wikipedia.org/wiki/Electric_potential_energy"><b>Coulomb's potential</a> ||<i>x-y</i>||<i><sup>-d</sup></i> and many other functions. In our software we select three potentials: the <a href="http://en.wikipedia.org/wiki/Yukawa_potential" title="Yukawa potential"><b>Yukawa potential</a> <i>f</i>(<i>x-y</i>)=exp(-||<i>x-y</i>||/<i>r</i>)/||<i>x-y</i>||, the Gaussian potential with singularity <i>f</i>(<i>x-y</i>)=exp(-||<i>x-y</i>||<sup>2</sup>/<i>r</i><sup>2</sup>)/||<i>x-y</i>|| (or just the <i>Gaussian potential</i> for short), and the generalized Coulomb's potential <i>f</i>(<i>x-y</i>)=||<i>x-y</i>||<i><sup>-d</sup>. In these formulas, <i>r</i> is the <i>radius of interaction</i> and ||<i>x-y</i>|| is the Euclidean distance. These potentials produce usually very similar classification rules. </p>
+Let the labelled training examples for all classes be given. For each (<i>i</i><sup>th</sup>) class we construct a function ("potential energy") <i>U<sub>i</sub></i>(<i>x</i>) in the data space. Point <i>x</i> belongs to the class with the highest energy <i>U<sub>i</sub></i>(<i>x</i>) at this point. The potential energy <i>U<sub>i</sub></i>(<i>x</i>) is a sum of the terms <i>f</i>(<i>x-y</i>) for all training examples <i>y</i> of the <i>i</i>,sup>th</sup> class: the training examples <i>y</i> "attract" point <i>x</i> with the interaction potential <i>f</i>. The possible choice of the potential function <i>f</i>(<i>x-y</i>) is very rich. For example, it might be the <a href="http://en.wikipedia.org/wiki/Normal_distribution" title="Normal distribution"><b>Normal distribution</a> <i>const&times;</i>exp(-||<i>x-y</i>||<sup>2</sup>/(2&sigma;<sup>2</sup>)), the generalized <a href="https://en.wikipedia.org/wiki/Electric_potential_energy"><b>Coulomb's potential</a> ||<i>x-y</i>||<i><sup>-d</sup></i> and many other functions. In our software we select three potentials: the <a href="http://en.wikipedia.org/wiki/Yukawa_potential" title="Yukawa potential"><b>Yukawa potential</a> <i>f</i>(<i>x-y</i>)=exp(-||<i>x-y</i>||/<i>r</i>)/||<i>x-y</i>||, the Gaussian potential with singularity <i>f</i>(<i>x-y</i>)=exp(-||<i>x-y</i>||<sup>2</sup>/<i>r</i><sup>2</sup>)/||<i>x-y</i>|| (or just the <i>Gaussian potential</i> for short), and the generalized Coulomb's potential <i>f</i>(<i>x-y</i>)=||<i>x-y</i>||<i><sup>-d</sup>. In these formulas, <i>r</i> is the <i>radius of interaction</i> and ||<i>x-y</i>|| is the Euclidean distance. These potentials produce usually very similar classification rules. </p>
 
 ##<a name="L41">Quadrupole approximation</a>##
 
 The main drawback of potential energy approach is the huge time consumption in the case of many data points. There is well known approach to improve situation: <a href="https://en.wikipedia.org/wiki/Multipole_expansion"><b>Multipole_expansion</a>. In our software we consider quadrupole approximation of each of used potentials. The main idea is to approximate function <i>U<sub>i</sub></i>(<i>x</i>)=&Sigma;<sub><i>y&isin;<i>C<sub>i</sub></sub> f</i>(<i>x-y</i>) by the second order terms of Taylor series with respect to y in the neighbor of point <i>&mu;<sub>i</sub></i>, where <i>C<sub>i</sub></i> is the set of data points which are belong to class <i>i</i>, |<i>C<sub>i</sub></i>| is number of elements in set <i>C<sub>i</sub></i>, and <i>&mu;<sub>i</sub></i>=&Sigma;<sub><i>y&isin;<i>C<sub>i</sub></sub> y/|<i>C<sub>i</sub></i>|. Derivation of formulas for quadrupole approximation for three used potentials can be found at the <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#End"><b>the end of this document</a>. The used formulas are presented below:
 
+###Common notation###
+
+<i>x</i> is points to test.<br>
+<i>Y</i>={<i>y</i>} is set of training points.<br>
+<i>C<sub>i</sub></i>={<i>y,y</i> is point of class <i>i</i>} is set of points of class <i>i</i>.<br>
+|<i>C<sub>i</sub></i>| is number of elements in set <i>C<sub>i</sub></i>.<br>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnMean.png"/> is the central point (centroid) of class <i>i</i>.<br>
+<i>&Delta;<sub>y</sub>=y-&mu;<sub>i</sub></i> is deviation of data point y from the centroid of class <i>i</i>.<br>
+<i>x<sub>p</sub>, y<sub>p</sub>, &mu;<sub>ip</sub>, and &Delta;<sub>yp</sub></i> are the <i>p</i> coordinate of corresponding points.<br>
+<i>D<sup>i</sup></i> is a matrix with elements <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnMatrix.png"/>.<br>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnConst.png"/> is a constant for membership function <i>U<sup>i</sup></i> calculation.
+
 ###Yukawa potential###
+Membership function is <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnConst.png"/>
+
+Quadrupole approximation is <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnConst.png"/>
+
+###Gaussian potential###
+Membership function is <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnConst.png"/>
+
+Quadrupole approximation is <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnConst.png"/>
+
+###Coulomb's potential###
+Membership function is <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnCoulomb.png"/>
+
+Quadrupole approximation is <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnCoulombLast.png"/>
+
