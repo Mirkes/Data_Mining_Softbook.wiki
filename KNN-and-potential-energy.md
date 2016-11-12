@@ -22,6 +22,8 @@ To get source codes download file <a href="https://github.com/Mirkes/Data_Mining
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L5"><b>Data reduction</b></a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L6"><b>&nbsp;&nbsp;&nbsp;&nbsp;KNN for selection of class-outliers</b></a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L7"><b>&nbsp;&nbsp;&nbsp;&nbsp;CNN for data reduction</b></a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L8"><b>Brief user guide</b></a><br>
+
 
 #<a name="L1">Algorithms</a>#
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L2"><b>Classification</b></a><br>
@@ -111,3 +113,5 @@ We use an <i>advanced procedure</i> to order the set of all examples <i>X</i> be
  The calculation of the border ration is illustrated by the picture on the left. The data points are labeled by colors. The initial point is <i>x</i>. Its label is red. External points are blue and green. The closest to <i>x</i> external point is <i>y</i>. The closest to <i>y</i> red pont (with the same label as <i>x</i>) is <i>x'</i>. The border ratio <i>a</i>(<i>x</i>)=||<i>x'-y</i>||/||<i>x-y</i>|| is the attribute of the initial point <i>x</i>.
 
 Let us order examples <i>x</i> from <i>X</i> in accordance with the values of <i>a</i>(<i>x</i>), in the descending order (from the biggest to the smallest values with an arbitrary order of the elements with the same values of <i>a</i>) and then apply the CNN procedure. This ordering gives preferences to the borders of the classes for inclusion in the set of prototypes <i>U</i>.
+
+#<a name="L8"><b>Brief user guide</a>#
