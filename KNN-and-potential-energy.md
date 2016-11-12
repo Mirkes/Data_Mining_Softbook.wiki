@@ -61,24 +61,26 @@ The main drawback of potential energy approach is the huge time consumption in t
 <i>Y</i>={<i>y</i>} is set of training points.<br>
 <i>C<sub>i</sub></i>={<i>y,y</i> is point of class <i>i</i>} is set of points of class <i>i</i>.<br>
 |<i>C<sub>i</sub></i>| is number of elements in set <i>C<sub>i</sub></i>.<br>
-<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnMean.png"/> is the central point (centroid) of class <i>i</i>.<br>
+The central point (centroid) of class <i>i</i> is <br>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnMean.png"/>.<br>
 <i>&Delta;<sub>y</sub>=y-&mu;<sub>i</sub></i> is deviation of data point y from the centroid of class <i>i</i>.<br>
 <i>x<sub>p</sub>, y<sub>p</sub>, &mu;<sub>ip</sub>, and &Delta;<sub>yp</sub></i> are the <i>p</i> coordinate of corresponding points.<br>
-<i>D<sup>i</sup></i> is a matrix with elements <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnMatrix.png"/>.<br>
-<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnConst.png"/> is a constant for membership function <i>U<sup>i</sup></i> calculation.
+<i>D<sup>i</sup></i> is a matrix with elements<br> <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnMatrix.png"/>.<br>
+The constant for membership function <i>U<sup>i</sup></i> calculation is<br>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnConst.png"/> 
 
 ###Yukawa potential###
-Membership function is <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnConst.png"/>
+Membership function is<br> <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnYukawa.png"/>
 
-Quadrupole approximation is <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnConst.png"/>
+Quadrupole approximation is<br> <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnYukawaLast.png"/>
 
 ###Gaussian potential###
-Membership function is <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnConst.png"/>
+Membership function is<br> <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnGaussian.png"/>
 
-Quadrupole approximation is <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnConst.png"/>
+Quadrupole approximation is<br> <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnGaussianLast.png"/>
 
 ###Coulomb's potential###
-Membership function is <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnCoulomb.png"/>
+Membership function is<br> <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnCoulomb.png"/>
 
-Quadrupole approximation is <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnCoulombLast.png"/>
+Quadrupole approximation is<br> <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnCoulombLast.png"/>
 
