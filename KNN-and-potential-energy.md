@@ -89,7 +89,7 @@ Quadrupole approximation is<br> <img src="https://github.com/Mirkes/Data_Mining_
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L6"><b>KNN for selection of class-outliers</b></a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L7"><b>CNN for data reduction</b></a><br>
 
-##<a name="L6">KNN for selection of class-outliers</a>##
+##<a name="L6" href="https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm#Selection_of_class-outliers"><b>KNN for selection of class-outliers</a>##
 
 Some of the labelled training examples may be surrounded by the examples from the other classes. Such a situation may arise by plenty of reasons: (i) as a result of a random mistake, (ii) because of insufficient number of training examples of this class (an isolated example appears instead of a cluster), (iii) because of incomplete system of features (the classes are separated in other dimensions which we do not know), (iv) because there are too many training examples of other classes (unbalanced classes) that create too dense "hostile" background for the given small class and many other reasons
 
@@ -97,8 +97,18 @@ If a training example is surrounded by the examples from other classes it is cal
 
 KNN approach allows us to detect the class-outliers. Let us select two natural numbers, <i>q&ge;r&gt;0 .</i> We call a labeled training example the (<i>q,r</i>)NN class-outlier if among its <i>q</i> nearest neighbors there are more than <i>r</i> examples from other classes. In this software, we always use <i>q=r+1</i> and consider an example as a qNN class outlier if it has <i>q</i> nearest neighbors from other classes.
 
-##<a name="L7">CNN for data reduction</a>##
+##<a name="L7" href="https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm#CNN_for_data_reduction"><b>CNN for data reduction</a>##
 
 Condensed Nearest Neighbor rule (CNN) was invented to reduce the databases for kNN classification. It selects from examples the set of prototypes <i>U</i> that allows us to classify the example with the 1NN rule "almost" as successful as the 1NN with the initial database does.
 
 The CNN rule (the Hart algorithm) works iteratively. Let us order the set <i>X</i> of the training examples and numerate them: <i>X</i>={<i>x</i><sub>1</sub>, <i>x</i><sub>2</sub>, ... <i>x<sub>n</sub></i>}. Starting with <i>U</i>={<i>x</i><sub>1</sub>}, CNN scans all elements of <i>X</i>. We add to <i>U</i> an example <i>x</i> from <i>X</i> if its nearest prototype from <i>U</i> does not match in label with <i>x</i>. If during the scan of <i>X</i> some new prototypes are added to <i>U</i> then we repeat the scan until no more prototypes are added. After that, we use <i>U</i> instead of <i>X</i> in the classification. The examples that were not included in the set of prototypes are called "absorbed" points. A trivial remark: if an example <i>x</i> is included in <i>U</i> as a prototype then we can exclude it from <i>X</i> and do not test in the following scans.
+
+<table border="1" cellspacing="0" cellpadding="0" align="left" width="60">
+ <tbody><tr>
+  <td style="border:inset black 1.0pt">
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnCNN.png"/>
+  </td>
+<td>
+</td></tr>
+</tbody></table>
+
