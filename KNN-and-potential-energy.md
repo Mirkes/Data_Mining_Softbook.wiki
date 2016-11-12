@@ -103,10 +103,10 @@ Condensed Nearest Neighbor rule (CNN) was invented to reduce the databases for k
 
 The CNN rule (the Hart algorithm) works iteratively. Let us order the set <i>X</i> of the training examples and numerate them: <i>X</i>={<i>x</i><sub>1</sub>, <i>x</i><sub>2</sub>, ... <i>x<sub>n</sub></i>}. Starting with <i>U</i>={<i>x</i><sub>1</sub>}, CNN scans all elements of <i>X</i>. We add to <i>U</i> an example <i>x</i> from <i>X</i> if its nearest prototype from <i>U</i> does not match in label with <i>x</i>. If during the scan of <i>X</i> some new prototypes are added to <i>U</i> then we repeat the scan until no more prototypes are added. After that, we use <i>U</i> instead of <i>X</i> in the classification. The examples that were not included in the set of prototypes are called "absorbed" points. A trivial remark: if an example <i>x</i> is included in <i>U</i> as a prototype then we can exclude it from <i>X</i> and do not test in the following scans.
 
-<table border="1" cellspacing="0" cellpadding="0" align="left" width="60">
+<table>
  <tbody><tr>
-  <td style="border:inset black 1.0pt">
-<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnCNN.png"/>
+  <td border="1">
+<img border="2" src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnCNN.png"/>
   </td>
 <td>
 </td></tr>
