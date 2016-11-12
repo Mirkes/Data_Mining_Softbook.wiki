@@ -19,19 +19,19 @@ To get source codes download file <a href="https://github.com/Mirkes/Data_Mining
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L3"><b>&nbsp;&nbsp;&nbsp;&nbsp;K-nearest neighbor algorithm (kNN)</b></a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L4"><b>&nbsp;&nbsp;&nbsp;&nbsp;Potential Energy</b></a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L41"><b>&nbsp;&nbsp;&nbsp;&nbsp;Quadrupole approximation</b></a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L5"><b>Data reduction</b></a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L6"><b>&nbsp;&nbsp;&nbsp;&nbsp;KNN for selection of class-outliers</b></a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L7"><b>&nbsp;&nbsp;&nbsp;&nbsp;CNN for data reduction</b></a><br>
 
-
-##<a name="L1">Algorithms</a>
+#<a name="L1">Algorithms</a>#
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L2"><b>Classification</b></a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L3"><b>K-nearest neighbor algorithm (kNN)</b></a><br>
-<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L4"><b>&nbsp;&nbsp;&nbsp;&nbsp;Potential Energy</b></a><br>
-<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L41"><b>&nbsp;&nbsp;&nbsp;&nbsp;Quadrupole approximation</b></a><br>
-
-
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L4"><b>Potential Energy</b></a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L41"><b>Quadrupole approximation</b></a><br>
 
 ##<a name="L2"></a><a href="http://en.wikipedia.org/wiki/Classification_in_machine_learning">Classification</a>##
 
-Classification is a supervised procedure, i.e. a procedure that learns to classify new instances based on learning from a training set of instances that have been properly labeled by hand with the correct classes. The training examples are vectors in a multidimensional feature space, each with a class label. A <a href="http://en.wikipedia.org/wiki/Statistical_classification#Learning_classifiers._Problem_statement" "learning="" "=""><b>learning classifier</a> is able to learn based on a sample. The data-set used for training consists of information <i>x</i> and <i>y</i> for each data-point, where <i>x</i> denotes what is generally a vector of observed characteristics for the data-item and <i>y</i> denotes a group-label. The label <i>y</i> can take only a finite number of values. The classification problem can be stated as follows: given training data produce a rule (or "classifier") <i>h</i>, such that <i>h</i>(<i>x</i>) can be evaluated for any possible value of <i>x</i> (not just those included in the training data). In this applet, two classification methods are presented.
+Classification is a supervised procedure, i.e. a procedure that learns to classify new instances based on learning from a training set of instances that have been properly labeled by hand with the correct classes. The training examples are vectors in a multidimensional feature space, each with a class label. A <a href="http://en.wikipedia.org/wiki/Statistical_classification#Learning_classifiers._Problem_statement" "learning="" "=""><b>learning classifier</a> is able to learn based on a sample. The data-set used for training consists of information <i>x</i> and <i>y</i> for each data-point, where <i>x</i> denotes what is generally a vector of observed characteristics for the data-item and <i>y</i> denotes a group-label. The label <i>y</i> can take only a finite number of values. The classification problem can be stated as follows: given training data produce a rule (or "classifier") <i>h</i>, such that <i>h</i>(<i>x</i>) can be evaluated for any possible value of <i>x</i> (not just those included in the training data). In this software, two classification methods are presented.
 
 ##<a name="L3"></a><a href="http://en.wikipedia.org/wiki/KNN#Algorithm">K-nearest neighbor algorithm (kNN)</a>##
 
@@ -84,3 +84,21 @@ Membership function is<br> <img src="https://github.com/Mirkes/Data_Mining_Softb
 
 Quadrupole approximation is<br> <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnCoulombLast.png"/>
 
+#<a name="L5">Data reduction</a>#
+
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L6"><b>KNN for selection of class-outliers</b></a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L7"><b>CNN for data reduction</b></a><br>
+
+##<a name="L6">KNN for selection of class-outliers</a>##
+
+Some of the labelled training examples may be surrounded by the examples from the other classes. Such a situation may arise by plenty of reasons: (i) as a result of a random mistake, (ii) because of insufficient number of training examples of this class (an isolated example appears instead of a cluster), (iii) because of incomplete system of features (the classes are separated in other dimensions which we do not know), (iv) because there are too many training examples of other classes (unbalanced classes) that create too dense "hostile" background for the given small class and many other reasons
+
+If a training example is surrounded by the examples from other classes it is called the <i>class-outlier</i>. The simplest approach to handle these class-outliers is to detect them and separate for the future analysis. In any case, for the kNN-based classificators they will produce just noise.
+
+KNN approach allows us to detect the class-outliers. Let us select two natural numbers, <i>q&ge;r&gt;0 .</i> We call a labeled training example the (<i>q,r</i>)NN class-outlier if among its <i>q</i> nearest neighbors there are more than <i>r</i> examples from other classes. In this software, we always use <i>q=r+1</i> and consider an example as a qNN class outlier if it has <i>q</i> nearest neighbors from other classes.
+
+##<a name="L7">CNN for data reduction</a>##
+
+Condensed Nearest Neighbor rule (CNN) was invented to reduce the databases for kNN classification. It selects from examples the set of prototypes <i>U</i> that allows us to classify the example with the 1NN rule "almost" as successful as the 1NN with the initial database does.
+
+The CNN rule (the Hart algorithm) works iteratively. Let us order the set <i>X</i> of the training examples and numerate them: <i>X</i>={<i>x</i><sub>1</sub>, <i>x</i><sub>2</sub>, ... <i>x<sub>n</sub></i>}. Starting with <i>U</i>={<i>x</i><sub>1</sub>}, CNN scans all elements of <i>X</i>. We add to <i>U</i> an example <i>x</i> from <i>X</i> if its nearest prototype from <i>U</i> does not match in label with <i>x</i>. If during the scan of <i>X</i> some new prototypes are added to <i>U</i> then we repeat the scan until no more prototypes are added. After that, we use <i>U</i> instead of <i>X</i> in the classification. The examples that were not included in the set of prototypes are called "absorbed" points. A trivial remark: if an example <i>x</i> is included in <i>U</i> as a prototype then we can exclude it from <i>X</i> and do not test in the following scans.
