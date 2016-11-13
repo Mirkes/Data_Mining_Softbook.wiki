@@ -23,6 +23,11 @@ To get source codes download file <a href="https://github.com/Mirkes/Data_Mining
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L6"><b>&nbsp;&nbsp;&nbsp;&nbsp;KNN for selection of class-outliers</b></a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L7"><b>&nbsp;&nbsp;&nbsp;&nbsp;CNN for data reduction</b></a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L8"><b>Brief user guide</b></a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L81"><b>&nbsp;&nbsp;&nbsp;&nbsp;Menu panel "Data set"</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L82"><b>&nbsp;&nbsp;&nbsp;&nbsp;Menu panel "Data reduce"</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L83"><b>&nbsp;&nbsp;&nbsp;&nbsp;Menu panel "Tests</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L84"><b>&nbsp;&nbsp;&nbsp;&nbsp;Menu panel "Save/Load"</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L85"><b>&nbsp;&nbsp;&nbsp;&nbsp;Button "Save figure"</a>
 
 
 #<a name="L1">Algorithms</a>#
@@ -207,3 +212,12 @@ Press button "Remove" results of cross-validation.
 ###Map###
 
 The right part of menu panel allows you to prepare the full classification map for the chosen method. Each point of the work desk will be colored in the color of the correspondent class or in white. White color on the map corresponds to the unsuccessfully classified points: ambiguous classification in kNN of indistinguishable values of potential energies.
+
+##<a name="L85"></a>Button "Save figures"##
+
+This button allow saving of current state of work desk into graphic file. There are four formats to save figure:
+
+jpg - Joint Photographic Experts Group<br>
+png - Portable Network Graphics<br>
+gif - Graphics Interchange Format<br>
+eps - Encapsulated PostScript
