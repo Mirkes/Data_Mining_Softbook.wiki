@@ -174,13 +174,14 @@ After data reduction, the absorbed data points and the outliers do not participa
 
 <i>Warning</i>. After the CNN procedure the best result in testing and validation gives the 1NN classification algorithm (or the method of protential energy). The kNN method with <i>k</i>&gt;1 does not work properly after this type of data reduction. The cross - validation will demonstrate you that it is almost impossible to delete any prototype from reduced data.
 
+The "<b>Unselect</b>" button cancels the data reduction results and returns the previous picture.
 
 ##<a name="L81"></a>"Tests"##
 
 <table><tbody><tr><td width=400>
 <img border="0" src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnTest.png">
-  </td><td>
+</td><td>
 The menu panel "Tests" allows you to test classifier. There are three types of tests in this software.
-</td>
- </tr>
-</tbody></table>
+</td></tr></tbody></table>
+
+
