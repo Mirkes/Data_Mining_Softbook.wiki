@@ -115,3 +115,72 @@ We use an <i>advanced procedure</i> to order the set of all examples <i>X</i> be
 Let us order examples <i>x</i> from <i>X</i> in accordance with the values of <i>a</i>(<i>x</i>), in the descending order (from the biggest to the smallest values with an arbitrary order of the elements with the same values of <i>a</i>) and then apply the CNN procedure. This ordering gives preferences to the borders of the classes for inclusion in the set of prototypes <i>U</i>.
 
 #<a name="L8"><b>Brief user guide</a>#
+
+<table border=0><tr><td width=50%><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnMain.png" /></td> <td>
+The software contains four menu panels (top left), University of Leicester label (top right), work desk (center), the label of the Attribution 3.0 Creative Commons publication license (bottom left) and button "Save figure" (bottom right).<br><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L81"><b>Menu panel "Data set"</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L82"><b>Menu panel "Data reduce"</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L83"><b>Menu panel "Tests</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L84"><b>Menu panel "Save/Load"</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L85"><b>Button "Save figure"</a>
+</td></tr></table>
+
+To visit the web-site of the University of Leicester click on the University of Leicester logo.
+
+To read the Creative Commons publication license click on the bottom license panel.
+
+##<a name="L81"></a>"Data set"##
+
+<table><tbody><tr><td width=400>
+<img border="0" src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/Dataset.png">
+  </td><td>
+The first menu panel allows you to create and edit the data set. Every data point is displayed as a small circle on the work desk.
+</td>
+ </tr>
+</tbody></table>
+
+The left part of the Data set panel contains one big colored rectangle and a pallet built from six small differently colored rectangles. To select one of the six colors click on a small rectangle. The big colored rectangle displays the currently selected color.
+
+Different colors are needed to indicate different classes. The points with the same color are training examples for the same class. <b>To start classification, it is necessary to create the training examples of several classes (several colors).</b>
+
+
+The right part of the Data set panel contains six buttons. The first three buttons change the type of cursor brush.
+
+The button "One point" switches the brush to add single points. Every mouse click on the work desk will add a point to the data set.
+
+The button "Scatter" allows you to add several points by one mouse click. You can choose the number of added points in the "Number of points" spinner in the middle part of the menu panel. Points are scattered randomly in a circle whose radius is determined by the slider "Caliber" in the middle part of the menu panel.
+
+The button "Erase" switches the mouse cursor in the eraser. When you click the eraser mouse cursor on the work desk, all points, whose centres are covered by the cursor, are removed from the work desk.
+
+The button "Select" is not used in this software
+
+When you press the "Random" button several points are added on the work desk. The number of points is defined by the "Number of points" spinner. The locations of new points are generated randomly on whole work desk.
+
+The button "Erase all" fully clears the work desk. It removes all kinds of object: data points, centroids, test results, maps and so on.
+
+##<a name="L82"></a>"Data reduce"##
+
+<table><tbody><tr><td width=400>
+<img border="0" src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnDataReduction.png">
+</td><td>
+The menu panel "Data reduce" gives you the possibility for data reduction. The data reduction here includes two operations: selection of the class-outliers and concentration of data (we implemented here the CNN algorithm with advanced preordering of data according to the border ratio). The class-outliers here are the training examples whose <i>q</i> nearest neighbors belong to the other classes. You can choose this number of NNs for outlier detection. Its default value is <i>q</i>=3.
+</td></tr></tbody></table>
+<table><tbody><tr><td width=150>
+<img border="0" src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnOutlier.png">
+</td><td>
+"<b>Implement reduction</b>". When you press this button, each data point transforms into a sample of one of three different types. It can become a prototype (they are displayed as squares). It can be transformed into an outlier (a cross) or an absorbed point (an empty circle).
+</td></tr></tbody></table>
+After data reduction, the absorbed data points and the outliers do not participate in the classification tasks, testing and mapping. In the left bottom corner of the work desk the percents of prototypes, outliers and absorbed elements are displayed for each class.
+
+<i>Warning</i>. After the CNN procedure the best result in testing and validation gives the 1NN classification algorithm (or the method of protential energy). The kNN method with <i>k</i>&gt;1 does not work properly after this type of data reduction. The cross - validation will demonstrate you that it is almost impossible to delete any prototype from reduced data.
+
+
+##<a name="L81"></a>"Tests"##
+
+<table><tbody><tr><td width=400>
+<img border="0" src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnTest.png">
+  </td><td>
+The menu panel "Tests" allows you to test classifier. There are three types of tests in this software.
+</td>
+ </tr>
+</tbody></table>
