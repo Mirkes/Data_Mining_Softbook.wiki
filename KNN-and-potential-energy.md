@@ -213,6 +213,15 @@ Press button "Remove" results of cross-validation.
 
 The right part of menu panel allows you to prepare the full classification map for the chosen method. Each point of the work desk will be colored in the color of the correspondent class or in white. White color on the map corresponds to the unsuccessfully classified points: ambiguous classification in kNN of indistinguishable values of potential energies.
 
+##<a name="L84"></a>"Save/Load"##
+
+<table><tbody><tr><td width=400>
+<img border="0" src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/kmeansSaveLoad.png">
+  </td><td>The last menu panel "Save/Load" provide a capability to save formed figures into text files and load a previously saved text files into software.
+</td>
+ </tr>
+</tbody></table>
+
 ##<a name="L85"></a>Button "Save figures"##
 
 This button allow saving of current state of work desk into graphic file. There are four formats to save figure:
