@@ -194,3 +194,16 @@ The parameter "Number of nearest neighbours" is the number of neighbours <i>k</i
 The parameter "Effective radius of interaction" is the radius of interaction <i>r</i> in the Yukawa, Gaussian and  Coulomb's potential used for calculation of the potential energy (this radius can be selected between 1 and 200 because the height of the work desk is 400. The tick box "Apply quadrupole approximation" serves to alternate potential and quadrupole approximation.
 </td></tr></tbody></table>
 
+###Manual test###
+
+The manual test allows you to predict the class of one test point. For this purpose click mouse on work desk at the point of interest. For kNN the <i>k</i> nearest neighbors will be displayed on screen as 9-ray stars and result of the classification will be demonstrated as a big circle. If classification was successful and unambiguous then the circle will have the same color as the predicted class. If classification was not successful, answered circle will have more than one color. For the method of potential energy, the ambiguous classification is improbable and the circle should always be in one color. To remove result of manual test press button "Remove results".
+
+###Cross-validation###
+
+The middle part of menu panel provides you a tool for <a href="http://en.wikipedia.org/wiki/Cross-validation_(statistics)#Leave-one-out_cross-validation"><b>leave-one-out cross-validation</a> test. This test uses a single observation from the original sample as the validation data, and the remaining observations as the training data. This is repeated such that each observation in the sample is used once as the validation data. Radio buttons allow you to choose the method for test. If a data point is tested successful then it is displayed as a data points. Else it displayed as a big circle (an answer points - see above): the big circles show the data points that change their class (color) in cross-validation. They are colored in the predicted color which is different from the original one.
+
+Press button "Remove" results of cross-validation.
+
+###Map###
+
+The right part of menu panel allows you to prepare the full classification map for the chosen method. Each point of the work desk will be colored in the color of the correspondent class or in white. White color on the map corresponds to the unsuccessfully classified points: ambiguous classification in kNN of indistinguishable values of potential energies.
