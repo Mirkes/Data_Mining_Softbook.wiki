@@ -181,7 +181,7 @@ After data reduction, the absorbed data points and the outliers do not participa
 
 The "<b>Unselect</b>" button cancels the data reduction results and returns the previous picture.
 
-##<a name="L81"></a>"Tests"##
+##<a name="L83"></a>"Tests"##
 
 <table><tbody><tr><td width=400>
 <img border="0" src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnTest.png">
