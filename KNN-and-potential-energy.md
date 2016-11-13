@@ -28,8 +28,8 @@ To get source codes download file <a href="https://github.com/Mirkes/Data_Mining
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L83"><b>&nbsp;&nbsp;&nbsp;&nbsp;Menu panel "Tests</a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L84"><b>&nbsp;&nbsp;&nbsp;&nbsp;Menu panel "Save/Load"</a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L85"><b>&nbsp;&nbsp;&nbsp;&nbsp;Button "Save figure"</a><br>
-<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L9"><b>Auxiliary information</a><br><a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L91"><b>&nbsp;&nbsp;&nbsp;&nbsp;Exercises for students</a><br>
-
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L9"><b>Auxiliary information</a><br><a href="http://www.math.le.ac.uk/people/ag153/homepage/KNN/KNNexcercise.htm"><b>&nbsp;&nbsp;&nbsp;&nbsp;Exercises for students</a><br>
+<b>Students' Homeworks:</b><br> <a href="http://www.math.le.ac.uk/people/ag153/homepage/KNN/OliverKNN_Talk.pdf"><b>Talk 1;</b></a> <a href="http://www.math.le.ac.uk/people/ag153/homepage/KNN/OliverKNN_Presentation.pdf"><b>Presentation 1;</b></a> <a href="http://www.math.le.ac.uk/people/ag153/homepage/KNN/knncnnnathanifill.pptx"><b>Presentation 2</b></a> <br>
 
 #<a name="L1">Algorithms</a>#
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L2"><b>Classification</b></a><br>
