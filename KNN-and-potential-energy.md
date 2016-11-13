@@ -28,7 +28,9 @@ To get source codes download file <a href="https://github.com/Mirkes/Data_Mining
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L83"><b>&nbsp;&nbsp;&nbsp;&nbsp;Menu panel "Tests</a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L84"><b>&nbsp;&nbsp;&nbsp;&nbsp;Menu panel "Save/Load"</a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L85"><b>&nbsp;&nbsp;&nbsp;&nbsp;Button "Save figure"</a><br>
-<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L9"><b>Auxiliary information</a><br><a href="http://www.math.le.ac.uk/people/ag153/homepage/KNN/KNNexcercise.htm"><b>&nbsp;&nbsp;&nbsp;&nbsp;Exercises for students</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L9"><b>Auxiliary information</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L91"><b>&nbsp;&nbsp;&nbsp;&nbsp;Derivation of formulas for quadrupole approximation</a><br>
+<a href="http://www.math.le.ac.uk/people/ag153/homepage/KNN/KNNexcercise.htm"><b>&nbsp;&nbsp;&nbsp;&nbsp;Exercises for students</a><br>
 <b>&nbsp;&nbsp;&nbsp;&nbsp;Students' Homeworks:</b><br> <a href="http://www.math.le.ac.uk/people/ag153/homepage/KNN/OliverKNN_Talk.pdf"><b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Talk 1;</b></a><br>
 <a href="http://www.math.le.ac.uk/people/ag153/homepage/KNN/OliverKNN_Presentation.pdf"><b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Presentation 1;</b></a><br>
 <a href="http://www.math.le.ac.uk/people/ag153/homepage/KNN/knncnnnathanifill.pptx"><b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Presentation 2</b></a> <br>
@@ -233,4 +235,67 @@ jpg - Joint Photographic Experts Group<br>
 png - Portable Network Graphics<br>
 gif - Graphics Interchange Format<br>
 eps - Encapsulated PostScript
+
+#<a name="L9"></a>Auxiliary information#
+
+##<a name="L91"></a>Derivation of formulas for quadrupole approximation##
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L910"><b>&nbsp;&nbsp;&nbsp;&nbsp;Common notation</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L911"><b>&nbsp;&nbsp;&nbsp;&nbsp;Coulomb's potential</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L912"><b>&nbsp;&nbsp;&nbsp;&nbsp;Yukawa potential</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L913"><b>&nbsp;&nbsp;&nbsp;&nbsp;Gaussian potential</a>
+
+###<a name="L910"></a>Common notation###
+
+<i>x</i> is points to test.<br>
+<i>Y</i>={<i>y</i>} is set of training points.<br>
+<i>C<sub>i</sub></i>={<i>y,y</i> is point of class <i>i</i>} is set of points of class <i>i</i>.<br>
+|<i>C<sub>i</sub></i>| is number of elements in set <i>C<sub>i</sub></i>.<br>
+The central point (centroid) of class <i>i</i> is <br>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnMean.png"/>.<br>
+<i>&Delta;<sub>y</sub>=y-&mu;<sub>i</sub></i> is deviation of data point y from the centroid of class <i>i</i>. This deviation holds equality:<br>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm1.png"/>.<br>
+<i>x<sub>p</sub>, y<sub>p</sub>, &mu;<sub>ip</sub>, and &Delta;<sub>yp</sub></i> are the <i>p</i> coordinate of corresponding points.<br>
+<i>D<sup>i</sup></i> is a matrix with elements<br> <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnMatrix.png"/>.<br>
+The constant for membership function <i>U<sup>i</sup></i> calculation is<br>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnConst.png"/><br>
+[<i>h(<i>x</i>)</i>]<i><sub>z</sub></i>=<i>h</i>(<i>z</i>) is the value of function into the square brackets which is calculated at the point <i>x=z</i>.
+
+###<a name="L911"></a>Coulomb's potential###
+
+Function for one point is <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm1.png"/>.
+
+Membership function is<br> <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnYukawa.png"/>
+
+Zero term of Taylor series for one summand is<br>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm3.png"/>
+
+The total zero term is<br>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm4.png"/>
+
+The first term of Taylor series is<br>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm5.png"/>
+
+The total first term is<br>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm6.png"/>
+
+The second term on Taylor series for <i>p</i>&ne;<i>q</i> is<br>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm7.png"/>
+
+The second term on Taylor series for <i>p</i>=<i>q</i> is<br>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm8.png"/>
+
+The total second term is<br>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm9.png"/>
+
+Quadrupole approximation is<br>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnYukawaLast.png"/>
+
+
+###<a name="L912"></a>Yukawa potential###
+
+###<a name="L913"></a>Gaussian potential###
+
+
+
+
 
