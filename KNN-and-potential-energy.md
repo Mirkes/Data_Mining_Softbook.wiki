@@ -28,6 +28,7 @@ To get source codes download file <a href="https://github.com/Mirkes/Data_Mining
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L83"><b>&nbsp;&nbsp;&nbsp;&nbsp;Menu panel "Tests</a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L84"><b>&nbsp;&nbsp;&nbsp;&nbsp;Menu panel "Save/Load"</a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L85"><b>&nbsp;&nbsp;&nbsp;&nbsp;Button "Save figure"</a>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L9"><b>Exercises for students</a><br>
 
 
 #<a name="L1">Algorithms</a>#
