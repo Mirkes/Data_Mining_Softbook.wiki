@@ -32,7 +32,7 @@ To get source codes download file <a href="https://github.com/Mirkes/Data_Mining
 <b>&nbsp;&nbsp;&nbsp;&nbsp;Students' Homeworks:</b><br> <a href="http://www.math.le.ac.uk/people/ag153/homepage/KNN/OliverKNN_Talk.pdf"><b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Talk 1;</b></a><br>
 <a href="http://www.math.le.ac.uk/people/ag153/homepage/KNN/OliverKNN_Presentation.pdf"><b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Presentation 1;</b></a><br>
 <a href="http://www.math.le.ac.uk/people/ag153/homepage/KNN/knncnnnathanifill.pptx"><b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Presentation 2</b></a> <br>
-
+<a href="http://arxiv.org/ftp/arxiv/papers/1211/1211.0879.pdf" yanshan="" shi=""><b>Yanshan Shi, Comparing K-Nearest Neighbors and Potential Energy Method in classification problem. A case study using KNN applet by E.M. Mirkes and real life benchmark data sets, arXiv:1211.0879 [stat.ML], 2012</b></a>
 #<a name="L1">Algorithms</a>#
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L2"><b>Classification</b></a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L3"><b>K-nearest neighbor algorithm (kNN)</b></a><br>
