@@ -181,7 +181,16 @@ The "<b>Unselect</b>" button cancels the data reduction results and returns the 
 <table><tbody><tr><td width=400>
 <img border="0" src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnTest.png">
 </td><td>
-The menu panel "Tests" allows you to test classifier. There are three types of tests in this software.
+The menu panel "Tests" allows you to test classifier. There are three types of tests in this software. To start testing select one of the classifiers in the combo box "Method to use". You can change parameters of selected method by click "Option" button. 
 </td></tr></tbody></table>
 
+<table><tbody><tr><td width=300>
+<img border="0" src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnParamKnn.png">
+</td><td>
+The parameter "Number of nearest neighbours" is the number of neighbours <i>k</i> for KNN.
+</td></tr><tr><td width=300>
+<img border="0" src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnParamPot.png">
+</td><td>
+The parameter "Effective radius of interaction" is the radius of interaction <i>r</i> in the Yukawa, Gaussian and  Coulomb's potential used for calculation of the potential energy (this radius can be selected between 1 and 200 because the height of the work desk is 400. The tick box "Apply quadrupole approximation" serves to alternate potential and quadrupole approximation.
+</td></tr></tbody></table>
 
