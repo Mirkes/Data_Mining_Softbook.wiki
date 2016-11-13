@@ -22,7 +22,6 @@ To get source codes download file <a href="https://github.com/Mirkes/Data_Mining
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L7"><b>&nbsp;&nbsp;&nbsp;&nbsp;Menu panel "Save/Load"</a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L8"><b>&nbsp;&nbsp;&nbsp;&nbsp;Button "Save figure"</a>
 
-
 ##<a name="L1"><a href="http://en.wikipedia.org/wiki/K-means_clustering#Standard_algorithm">_k_-means standard algorithm</a>
 
 The most common algorithm uses an iterative refinement technique. Due to its ubiquity it is often called the <b><i>k</i>-means algorithm</b>; it is also referred to as <a href="http://en.wikipedia.org/wiki/Lloyd%27s_algorithm" title="Lloyd&#39;s algorithm"><b>Lloyd's algorithm</a>, particularly in the computer science community.
