@@ -324,9 +324,11 @@ Quadrupole approximation is<br> <img src="https://github.com/Mirkes/Data_Mining_
 ###<a name="L913"></a>Gaussian potential###
 
 
-Function for one point is <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm21.png"/>.
+Function for one point is<br>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm21.png"/>.
 
-Membership function is<br> <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnYukawa.png"/>
+Membership function is<br>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnGaussian.png"/>
 
 Zero term of Taylor series for one summand is<br>
 <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm23.png"/>
@@ -349,5 +351,5 @@ The second term on Taylor series for <i>p</i>=<i>q</i> is<br>
 The total second term is<br>
 <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm29.png"/>
 
-
+Quadrupole approximation is<br> <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnGaussianLast.png"/>
 
