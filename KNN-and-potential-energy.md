@@ -30,6 +30,10 @@ To get source codes download file <a href="https://github.com/Mirkes/Data_Mining
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L85"><b>&nbsp;&nbsp;&nbsp;&nbsp;Button "Save figure"</a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L9"><b>Auxiliary information</a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L91"><b>&nbsp;&nbsp;&nbsp;&nbsp;Derivation of formulas for quadrupole approximation</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L910"><b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Common notation</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L911"><b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Coulomb's potential</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L912"><b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yukawa potential</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L913"><b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gaussian potential</a>
 <a href="http://www.math.le.ac.uk/people/ag153/homepage/KNN/KNNexcercise.htm"><b>&nbsp;&nbsp;&nbsp;&nbsp;Exercises for students</a><br>
 <b>&nbsp;&nbsp;&nbsp;&nbsp;Students' Homeworks:</b><br> <a href="http://www.math.le.ac.uk/people/ag153/homepage/KNN/OliverKNN_Talk.pdf"><b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Talk 1;</b></a><br>
 <a href="http://www.math.le.ac.uk/people/ag153/homepage/KNN/OliverKNN_Presentation.pdf"><b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Presentation 1;</b></a><br>
@@ -239,10 +243,10 @@ eps - Encapsulated PostScript
 #<a name="L9"></a>Auxiliary information#
 
 ##<a name="L91"></a>Derivation of formulas for quadrupole approximation##
-<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L910"><b>&nbsp;&nbsp;&nbsp;&nbsp;Common notation</a><br>
-<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L911"><b>&nbsp;&nbsp;&nbsp;&nbsp;Coulomb's potential</a><br>
-<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L912"><b>&nbsp;&nbsp;&nbsp;&nbsp;Yukawa potential</a><br>
-<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L913"><b>&nbsp;&nbsp;&nbsp;&nbsp;Gaussian potential</a>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L910"><b>Common notation</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L911"><b>Coulomb's potential</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L912"><b>Yukawa potential</a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/KNN-and-potential-energy#L913"><b>Gaussian potential</a>
 
 ###<a name="L910"></a>Common notation###
 
