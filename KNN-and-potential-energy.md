@@ -262,7 +262,7 @@ The constant for membership function <i>U<sup>i</sup></i> calculation is<br>
 
 ###<a name="L911"></a>Coulomb's potential###
 
-Function for one point is <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm1.png"/>.
+Function for one point is <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm2.png"/>.
 
 Membership function is<br> <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnYukawa.png"/>
 
@@ -324,30 +324,30 @@ Quadrupole approximation is<br> <img src="https://github.com/Mirkes/Data_Mining_
 ###<a name="L913"></a>Gaussian potential###
 
 
-Function for one point is <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm1.png"/>.
+Function for one point is <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm21.png"/>.
 
 Membership function is<br> <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnYukawa.png"/>
 
 Zero term of Taylor series for one summand is<br>
-<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm3.png"/>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm23.png"/>
 
 The total zero term is<br>
-<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm4.png"/>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm24.png"/>
 
 The first term of Taylor series is<br>
-<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm5.png"/>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm25.png"/>
 
 The total first term is<br>
-<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm6.png"/>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm26.png"/>
 
 The second term on Taylor series for <i>p</i>&ne;<i>q</i> is<br>
-<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm7.png"/>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm27.png"/>
 
 The second term on Taylor series for <i>p</i>=<i>q</i> is<br>
-<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm8.png"/>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm28.png"/>
 
 The total second term is<br>
-<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm9.png"/>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm29.png"/>
 
 
 
