@@ -293,7 +293,8 @@ Quadrupole approximation is<br>
 
 ###<a name="L912"></a>Yukawa potential###
 
-Function for one point is <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm11.png"/>.
+Function for one point is<br>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnForm11.png"/>.
 
 Membership function is<br> <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/knnYukawa.png"/>
 
