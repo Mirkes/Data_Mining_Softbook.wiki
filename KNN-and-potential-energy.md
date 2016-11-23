@@ -73,7 +73,7 @@ The main drawback of potential energy approach is the huge time consumption in t
 
 ###Common notation###
 
-<i>x</i> is points to test.<br>
+<i>x</i> is point to test.<br>
 <i>Y</i>={<i>y</i>} is set of training points.<br>
 <i>C<sub>i</sub></i>={<i>y,y</i> is point of class <i>i</i>} is set of points of class <i>i</i>.<br>
 |<i>C<sub>i</sub></i>| is number of elements in set <i>C<sub>i</sub></i>.<br>
@@ -250,7 +250,7 @@ eps - Encapsulated PostScript
 
 ###<a name="L910"></a>Common notation###
 
-<i>x</i> is points to test.<br>
+<i>x</i> is point to test.<br>
 <i>Y</i>={<i>y</i>} is set of training points.<br>
 <i>C<sub>i</sub></i>={<i>y,y</i> is point of class <i>i</i>} is set of points of class <i>i</i>.<br>
 |<i>C<sub>i</sub></i>| is number of elements in set <i>C<sub>i</sub></i>.<br>
