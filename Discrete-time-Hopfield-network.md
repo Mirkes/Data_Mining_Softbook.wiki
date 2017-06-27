@@ -16,3 +16,29 @@ To get source codes download file <a href="https://github.com/Mirkes/Data_Mining
 # <a name="L1">Theory</a>
 A Hopfield network is well known. For example Wikipedia provide following description of <a href="https://en.wikipedia.org/wiki/Hopfield_network"><b>Hopfield network</b></a>:
 "A Hopfield network is a form of recurrent artificial neural network popularized by John Hopfield in 1982, but described earlier by Little in 1974. Hopfield nets serve as content-addressable memory systems with binary threshold nodes. They are guaranteed to converge to a local minimum, but will sometimes converge to a false pattern (wrong local minimum) rather than the stored pattern (expected local minimum). Hopfield networks also provide a model for understanding human memory."
+
+## <a name="L2">Network structure</a>
+We consider Hopfiled network for black/white image processing. Network contains number of neurons which is equal to number of pixels in image. Each neuron is connected with all other neurons and with it self. We consider binary image in +1,-1 notation: value -1 corresponds to the background (white) and value 1 corresponds to image (black).
+
+Let us consider training set of _M_ images ![_x_<sup>i</sup>,(_i_=1,...,M)](http://chart.apis.google.com/chart?cht=tx&chl=x^i, i=1,\ldots ,M) with _N_ pixels ![_x_<sup>i</sup><sub>j</sub>, (_i_=1,...,M, _j_=1,...,N)](http://chart.apis.google.com/chart?cht=tx&chl=x^i_j, i=1,\ldots ,M, j=1,\ldots ,N) in each image
+
+## <a name="L3">Network training</a>
+To form matrix of synaptic weights it is necessary to calculate 
+![Synaptic Weights](http://chart.apis.google.com/chart?cht=tx&chl=\sum_{i=0}^{n}{x})
+
+
+
+
+The ratio of the momentum to the velocity is the relativistic mass, m.
+
+![f1](http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}})
+
+And the relativistic mass and the relativistic kinetic energy are related by the formula:
+
+![f2]
+
+Einstein wanted to omit the unnatural second term on the right-hand side, whose only purpose is to make the energy at rest zero, and to declare that the particle has a total energy, which obeys: ![f3] which is a sum of the rest energy ![f4] and the kinetic energy.
+
+[f2]: http://chart.apis.google.com/chart?cht=tx&chl=E_k=mc^2-m_0c^2
+[f3]: http://chart.apis.google.com/chart?cht=tx&chl=E=mc^2
+[f4]: http://chart.apis.google.com/chart?cht=tx&chl=m_0c^2
