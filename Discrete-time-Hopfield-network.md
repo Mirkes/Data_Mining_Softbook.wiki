@@ -20,17 +20,12 @@ A Hopfield network is well known. For example Wikipedia provide following descri
 ## <a name="L2">Network structure</a>
 We consider Hopfiled network for black/white image processing. Network contains number of neurons which is equal to number of pixels in image. Each neuron is connected with all other neurons and with it self. We consider binary image in +1,-1 notation: value -1 corresponds to the background (white) and value 1 corresponds to image (black).
 
-Let us consider training set of _M_ images
-
- ![_x_<sup>i</sup>,(_i_=1,...,M)](http://chart.apis.google.com/chart?cht=tx&chl={x^i, (i=1,\ldots ,M)}) 
-
- ![aaa](http://chart.apis.google.com/chart?cht=tx&chl=x^i, (i=1,\ldots ,M)) 
-
-with _N_ pixels ![_x_<sup>i</sup><sub>j</sub>, (_i_=1,...,M, _j_=1,...,N)](http://chart.apis.google.com/chart?cht=tx&chl=x^i_j, (i=1,\ldots ,M, j=1,\ldots ,N) in each image
+Let us consider training set of _M_ images _x_<sup>i</sup>,(_i_=1,...,M) with _N_ pixels _x_<sup>i</sup><sub>j</sub>, (_i_=1,...,M, _j_=1,...,N).
 
 ## <a name="L3">Network training</a>
-To form matrix of synaptic weights it is necessary to calculate 
-![Synaptic Weights](http://chart.apis.google.com/chart?cht=tx&chl=\sum_{i=0}^{n}{x})
+To form matrix of synaptic weights it is necessary to calculate
+
+![Synaptic Weights](http://chart.apis.google.com/chart?cht=tx&chl={map_{ij}=\sum_{k=0}^{N}{x^k_ix^k_j}})
 
 
 
