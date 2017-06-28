@@ -11,6 +11,7 @@ To get source codes download file <a href="https://github.com/Mirkes/Data_Mining
 ## Content
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#L1"><b>Theory</b></a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#L2">&nbsp;&nbsp;&nbsp;&nbsp;<b>Network structure</b></a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#L3">&nbsp;&nbsp;&nbsp;&nbsp;<b>Network training</b></a><br>
 
 
 # <a name="L1">Theory</a>
@@ -25,7 +26,28 @@ There are many specific implementation of <a href="https://en.wikipedia.org/wiki
 ## <a name="L2">Network structure</a>
 We consider Hopfiled network for black/white image processing. Network contains number of neurons which is equal to number of pixels in image. Each neuron is connected with all other neurons and with it self. We consider binary image in +1,-1 notation: value -1 corresponds to the background (white) and value 1 corresponds to image (black).
 
-Let us consider training set of _M_ images _x_<sup>i</sup>,(_i_=1,...,M) with _N_ pixels _x_<sup>i</sup><sub>j</sub>, (_i_=1,...,M, _j_=1,...,N).
+Let us consider training set of _M_ images _x_<sup>i</sup>,(_i_=1,...,M) with _N_ pixels _x_<sup>i</sup><sub>j</sub>, (_i_=1,...,M, _j_=1,...,N). We can consider each image as vector with _N_ coordinates. It is evident that length of each image is ![Square root of _N_](http://chart.apis.google.com/chart?cht=tx&chl=\sqrt{N}):
+
+![](http://chart.apis.google.com/chart?cht=tx&chl={||x||=\sqrt{\sum_{i=1}^N{(x_i)^2}}=\sqrt{\sum_{i=1}^N{(\pm%201)^2}}=\sqrt{\sum_{i=1}^N{1}}=\sqrt{N}})
+
+Our purpose to find the image from the training set which is most similar to input image _x_. The simplest way is to calculate measure of similarity of _x_ with each image in training set and then find maximum. Alternative approach which looks like more biological is to transform image to received image that is more similar to "closest" image in training set.
+
+Let us use squared Euclidean distance as measure of dissimilarity. Since all images as vectors have the same length we can write
+
+![](http://chart.apis.google.com/chart?cht=tx&chl={||x-x^k||^2=||x-x^k||^2=||x||^2+||x^k||^2-2(x,x^k)=2(N-(x,x^k)),})
+
+where ![](http://chart.apis.google.com/chart?cht=tx&chl={(a,b)}) is dot product (inner product) of vectors _a_ and _b_.
+It means that usage of squared Euclidean distance as measure of dissimilarity is equivalent to usage of dot product of two images as measure of similarity.
+
+Let us find updated image in form of linear combination of images from the training set with dot product of input image and training set image as weight of this combination:
+
+![Network updating](http://chart.apis.google.com/chart?cht=tx&chl={x'=\text{sgn}(\sum_{i=1}^N{(x,x^i)x^i),})
+
+where sign(_x_) is signum function:
+
+![](http://chart.apis.google.com/chart?cht=tx&chl={sign(x)=1\text{%20if%20}x\geq0,sing(x)=-1\text{%20if%20}x<0})
+
+![](http://chart.apis.google.com/chart?cht=tx&chl={\text{sign}(x)=\left\{\begin{matrix}1&\text{if%20}x\geq%200\\-1&\text{if%20}x<0\end{matrix}\right})
 
 ## <a name="L3">Network training</a>
 To form matrix of synaptic weights it is necessary to calculate
