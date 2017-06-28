@@ -11,8 +11,11 @@ To get source codes download file <a href="https://github.com/Mirkes/Data_Mining
 ## Content
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#L1"><b>Theory</b></a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#L2">&nbsp;&nbsp;&nbsp;&nbsp;<b>Network structure</b></a><br>
-<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#L3">&nbsp;&nbsp;&nbsp;&nbsp;<b>Network training</b></a><br>
-
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#L3">&nbsp;&nbsp;&nbsp;&nbsp;<b>Training of complete usual network</b></a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#L4">&nbsp;&nbsp;&nbsp;&nbsp;<b>Training of usual network without self connection</b></a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#L5">&nbsp;&nbsp;&nbsp;&nbsp;<b>Network capacity</b></a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#L6">&nbsp;&nbsp;&nbsp;&nbsp;<b>Orthogonal network training</b></a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#L7">&nbsp;&nbsp;&nbsp;&nbsp;<b></b></a><br>
 
 # <a name="L1">Theory</a>
 A Hopfield network is well known. For example Wikipedia provide following description of <a href="https://en.wikipedia.org/wiki/Hopfield_network"><b>Hopfield network</b></a>:
@@ -69,7 +72,7 @@ if we interpret formula for weights of complete usual network as <a href="https:
 
 Really in this network each neuron has more chances to change sign compared to usual complete network because for the positive signal we subtract big positive number and for negative signal we add big positive number. This network is included into most of text books and on-line tutorials.
 
-## <a name="L5">Orthogonal network training</a>
+## <a name="L5">Network capacity</a>
 
 Usual network has restricted <a href="https://en.wikipedia.org/wiki/Hopfield_network#Capacity"><b>capasity:</b></a> network can recall approximately 0.14_N_ low correlated images. Requirement of low correlation is very important because
 t is easily demonstrate that for any big _N_ we can select three such images that at least one will be not recovered by usual and usual without self connection networks.
@@ -117,7 +120,11 @@ Really we have _x_<sup>2</sup> as output for this network for all three images.
 
 For network without self connection result is the same because we have to add/subtract correction 3. Since _N_>10 this correction change nothing.
 
-It means that for highly correlated images capacity of Hopfield's network is less than declared 0.138. To resolve this problem we can apply <a href="http://scholarsmine.mst.edu/cgi/viewcontent.cgi?article=2657&context=ele_comeng_facwork"><b>orthogonal network</b></a>. The main idea of this network is very simple: let us find orthonormal set of vectors _y_<sup>_j_</sup> (_j_=1,...,_K_) such that
+It means that for highly correlated images capacity of Hopfield's network is less than declared 0.138. 
+
+## <a name="L6">Orthogonal network training</a>
+
+To resolve problem with correlated images we can apply <a href="http://scholarsmine.mst.edu/cgi/viewcontent.cgi?article=2657&context=ele_comeng_facwork"><b>orthogonal network</b></a>. The main idea of this network is very simple: let us find orthonormal set of vectors _y_<sup>_j_</sup> (_j_=1,...,_K_) such that
 
 <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_orthonorm.gif"/>,
 
