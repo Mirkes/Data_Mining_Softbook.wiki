@@ -74,7 +74,7 @@ Really in this network each neuron has more chances to change sign compared to u
 Usual network has restricted <a href="https://en.wikipedia.org/wiki/Hopfield_network#Capacity"><b>capasity:</b></a> network can recall approximately 0.14_N_ low correlated images. Requirement of low correlation is very important because
 t is easily demonstrate that for any big _N_ we can select three such images that at least one will be not recovered by usual and usual without self connection networks.
 
-Let us take _N_>6, _N_/2<_K_<_N_-2. 
+Let us take _N_>10, _N_/2<_K_<_N_-2. 
 
 1. Set _x_<sup>1</sup><sub>_i_</sub>=1 for _i_=1,...,_K_, _x_<sup>1</sup><sub>_i_</sub>=-1 for _i_=_K_+1,...,_N_.
 1. Set _x_<sup>2</sup><sub>_i_</sub>=1 for _i_=1,...,_K_+1, _x_<sup>2</sup><sub>_i_</sub>=-1 for _i_=_K_+2,...,_N_.
@@ -115,8 +115,37 @@ It means that _x_''<sub>_K_+1</sub>=_x'_<sub>_i_</sub> for _i_=1,...,_N_. Since 
 
 Really we have _x_<sup>2</sup> as output for this network for all three images.
 
+For network without self connection result is the same because we have to add/subtract correction 3. Since _N_>10 this correction change nothing.
 
+It means that for highly correlated images capacity of Hopfield's network is less than declared 0.138. To resolve this problem we can apply <a href="http://scholarsmine.mst.edu/cgi/viewcontent.cgi?article=2657&context=ele_comeng_facwork"><b>orthogonal network</b></a>. The main idea of this network is very simple: let us find orthonormal set of vectors _y_<sup>_j_</sup> (_j_=1,...,_K_) such that
 
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_orthonorm.gif"/>,
 
+where 
+
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_Kronecker.gif"/>
+
+is Kronecker’s delta. To achieve this we can use <a href="https://en.wikipedia.org/wiki/Gram%E2%80%93Schmidt_process"><b>Gram-Schmidt procedure</b></a>.
+
+The first step is simple re-normalisation of the first vector _x_<sup>1</sup>:
+ 
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_renorm1.gif"/>.
+
+Let us have the first _k_ orthonormalised vectors _y_<sup>1</sup>,..., _y_<sup>_k_</sup>.
+To find the _k_+1 vector we must subtract from the _x_<sup>_k_+1</sup> projections onto all previously found vectors:
+ 
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_renorm2.gif"/>.
+
+where _W_<sup>_k_</sup> is matrix of synaptic weights for the first _k_ vectors. If _z_ is not equal to zero then _y_<sup>_k_+1</sup>=z/||z|| we have to select the next vector _x_<sup>_k_+2</sup> otherwise. In the last case we have _K_<_M_.
+
+This set of vectors holds all specified conditions. Moreover, 
+
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_renorm3.gif"/>.
+
+Let us check the work of developed net and use _x_<sup>_i_</sup> as input:
+
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_renorm_test.gif"/>.
+
+We can see that orthogonal network can restore any image from training set
 
 
