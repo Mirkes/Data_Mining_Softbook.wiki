@@ -19,8 +19,8 @@ A Hopfield network is well known. For example Wikipedia provide following descri
 "A Hopfield network is a form of recurrent artificial neural network popularized by John Hopfield in 1982, but described earlier by Little in 1974. Hopfield nets serve as content-addressable memory systems with binary threshold nodes. They are guaranteed to converge to a local minimum, but will sometimes converge to a false pattern (wrong local minimum) rather than the stored pattern (expected local minimum). Hopfield networks also provide a model for understanding human memory."
 
 There are many specific implementation of <a href="https://en.wikipedia.org/wiki/Hopfield_network"><b>Hopfield network</b></a>. In this software we implement three types:
-1. Classic network without diagonal elements with <a href="https://en.wikipedia.org/wiki/Hebbian_theory"><b>Hebbian rule</b></a>.
-1. Classic complete network (with diagonal elements) with <a href="https://en.wikipedia.org/wiki/Hebbian_theory"><b>Hebbian rule</b></a>.
+1. Classic network without self connections with <a href="https://en.wikipedia.org/wiki/Hebbian_theory"><b>Hebbian rule</b></a>.
+1. Classic complete network (with self connections) with <a href="https://en.wikipedia.org/wiki/Hebbian_theory"><b>Hebbian rule</b></a>.
 1. Orthogonal network (see original description <a href="http://scholarsmine.mst.edu/cgi/viewcontent.cgi?article=2657&context=ele_comeng_facwork"><b>here</b></a>).
 
 ## <a name="L2">Network structure</a>
@@ -38,6 +38,8 @@ Let us use squared Euclidean distance as measure of dissimilarity. Since all ima
 
 where (_a,b_) is dot product (inner product, scalar product) of vectors _a_ and _b_.
 It means that usage of squared Euclidean distance as measure of dissimilarity is equivalent to usage of dot product of two images as measure of similarity.
+
+## <a name="L3">Training of complete usual network</a>
 
 Let us find updated image in form of linear combination of images from the training set with dot product of input image and training set image as weight of this combination:
 
@@ -57,27 +59,64 @@ where matrix of synaptic weights contains elements
 
 This formula exactly corresponds to the  <a href="https://en.wikipedia.org/wiki/Hopfield_network#Hebbian_learning_rule_for_Hopfield_networks"><b>Hebbian rule</b></a> for a usual network.
 
-This formula can be interpreted by several ways. Sometimes this formula is interpreted as <a href="https://en.wikipedia.org/wiki/Hopfield_network#Neurons_attract_or_repel_each_other"><b>neurons attraction and repulsion.</b></a> In this case looks like reasonable to remove diagonal of matrix _W_: _w<sub>ii</sub>=0_ for all _i_.
+This formula can be interpreted by several ways. Sometimes this formula is interpreted as <a href="https://en.wikipedia.org/wiki/Hopfield_network#Neurons_attract_or_repel_each_other"><b>neurons attraction and repulsion.</b></a> 
+
+## <a name="L4">Training of usual network without self connection</a>
+
+if we interpret formula for weights of complete usual network as <a href="https://en.wikipedia.org/wiki/Hopfield_network#Neurons_attract_or_repel_each_other"><b>neurons attraction and repulsion</b></a> then it looks like reasonable to remove diagonal of matrix _W_: _w<sub>ii</sub>=0_ for all _i_. We call this network "usual without self connections". This network can be rewritten as
+
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_usual-Without.gif"/>.
+
+Really in this network each neuron has more chances to change sign compared to usual complete network because for the positive signal we subtract big positive number and for negative signal we add big positive number. This network is included into most of text books and on-line tutorials.
+
+## <a name="L5">Orthogonal network training</a>
+
+Usual network has restricted <a href="https://en.wikipedia.org/wiki/Hopfield_network#Capacity"><b>capasity:</b></a> network can recall approximately 0.14_N_ low correlated images. Requirement of low correlation is very important because
+t is easily demonstrate that for any big _N_ we can select three such images that at least one will be not recovered by usual and usual without self connection networks.
+
+Let us take _N_>6, _N_/2<_K_<_N_-2. 
+
+1. Set _x_<sup>1</sup><sub>_i_</sub>=1 for _i_=1,...,_K_, _x_<sup>1</sup><sub>_i_</sub>=-1 for _i_=_K_+1,...,_N_.
+1. Set _x_<sup>2</sup><sub>_i_</sub>=1 for _i_=1,...,_K_+1, _x_<sup>2</sup><sub>_i_</sub>=-1 for _i_=_K_+2,...,_N_.
+1. Set _x_<sup>3</sup><sub>_i_</sub>=1 for _i_=1,...,_K_+2, _x_<sup>3</sup><sub>_i_</sub>=-1 for _i_=_K_+3,...,_N_.
+
+Let us use _x_<sup>1</sup> as input vector _x_ for complete usual network. Let us calculate dot products
+1. (_x_,_x_<sup>1</sup>)=(_x_<sup>1</sup>,_x_<sup>1</sup>)=_N_ (all coordinates are the same).
+1. (_x_,_x_<sup>2</sup>)=(_x_<sup>1</sup>,_x_<sup>2</sup>)=_N_-2 (all coordinates are the same exclude _i_=_K_+1).
+1. (_x_,_x_<sup>3</sup>)=(_x_<sup>1</sup>,_x_<sup>3</sup>)=_N_-4 (all coordinates are the same exclude _i_=_K_+1,_K_+2).
+
+For _i_=1,...,_K_ we have _x_'<sub>_i_</sub>=sign((_x_,_x_<sup>1</sup>)_x_<sup>1</sup><sub>_i_</sub>+(_x_,_x_<sup>2</sup>)_x_<sup>2</sup><sub>_i_</sub>+(_x_,_x_<sup>3</sup>)_x_<sup>3</sup><sub>_i_</sub>)=sign(_N_+_N_-2+_N_-4)=sign(3_N_-6)=1.
+
+For _i_=_K_+3,...,_N_ we have _x_'<sub>_i_</sub>=sign((_x_,_x_<sup>1</sup>)_x_<sup>1</sup><sub>_i_</sub>+(_x_,_x_<sup>2</sup>)_x_<sup>2</sup><sub>_i_</sub>+(_x_,_x_<sup>3</sup>)_x_<sup>3</sup><sub>_i_</sub>)=sign(-_N_-_N_+2-_N_+4)=sign(-3_N_+6)=-1.
+
+For _i_=_K_+1 we have _x_'<sub>_i_</sub>=sign((_x_,_x_<sup>1</sup>)_x_<sup>1</sup><sub>_i_</sub>+(_x_,_x_<sup>2</sup>)_x_<sup>2</sup><sub>_i_</sub>+(_x_,_x_<sup>3</sup>)_x_<sup>3</sup><sub>_i_</sub>)=sign(-_N_+_N_-2+_N_-4)=sign(_N_-6)=1.
+
+For _i_=_K_+2 we have _x_'<sub>_i_</sub>=sign((_x_,_x_<sup>1</sup>)_x_<sup>1</sup><sub>_i_</sub>+(_x_,_x_<sup>2</sup>)_x_<sup>2</sup><sub>_i_</sub>+(_x_,_x_<sup>3</sup>)_x_<sup>3</sup><sub>_i_</sub>)=sign(-_N_-_N_+2+_N_-4)=sign(-_N_-2)=-1.
+
+It means that _x_'<sub>_K_+1</sub>=-_x_<sub>_K_+1</sub>, _x_'<sub>_i_</sub>=_x_<sub>_i_</sub> for _i_=1,...,_K_,_K_+2,...,_N_.
+
+Let us consider next iteration.
+
+1. (_x'_,_x_<sup>1</sup>)=_N_-2 (all coordinates are the same exclude _i_=_K_+1).
+1. (_x'_,_x_<sup>2</sup>)=_N_ (all coordinates are the same).
+1. (_x'_,_x_<sup>3</sup>)=_N_-2 (all coordinates are the same exclude _i_=_K_+2).
+
+Now we can calculate next update
+
+For _i_=1,...,_K_ we have _x_'<sub>_i_</sub>=sign((_x_,_x_<sup>1</sup>)_x_<sup>1</sup><sub>_i_</sub>+(_x_,_x_<sup>2</sup>)_x_<sup>2</sup><sub>_i_</sub>+(_x_,_x_<sup>3</sup>)_x_<sup>3</sup><sub>_i_</sub>)=sign(_N_-2+_N_+_N_-2)=sign(3_N_-4)=1.
+
+For _i_=_K_+3,...,_N_ we have _x_''<sub>_i_</sub>=sign((_x_',_x_<sup>1</sup>)_x_<sup>1</sup><sub>_i_</sub>+(_x'_,_x_<sup>2</sup>)_x_<sup>2</sup><sub>_i_</sub>+(_x'_,_x_<sup>3</sup>)_x_<sup>3</sup><sub>_i_</sub>)=sign(-_N_+2-_N_-_N_+2)=sign(-3_N_+4)=-1.
+
+For _i_=_K_+1 we have _x_''<sub>_i_</sub>=sign((_x_',_x_<sup>1</sup>)_x_<sup>1</sup><sub>_i_</sub>+(_x_',_x_<sup>2</sup>)_x_<sup>2</sup><sub>_i_</sub>+(_x_',_x_<sup>3</sup>)_x_<sup>3</sup><sub>_i_</sub>)=sign(-_N_-2+_N_+_N_-2)=sign(_N_)=1.
+
+For _i_=_K_+2 we have _x_''<sub>_i_</sub>=sign((_x_',_x_<sup>1</sup>)_x_<sup>1</sup><sub>_i_</sub>+(_x_',_x_<sup>2</sup>)_x_<sup>2</sup><sub>_i_</sub>+(_x_',_x_<sup>3</sup>)_x_<sup>3</sup><sub>_i_</sub>)=sign(-_N_+2-_N_+_N_-2)=sign(-_N_)=-1.
+
+It means that _x_''<sub>_K_+1</sub>=_x'_<sub>_i_</sub> for _i_=1,...,_N_. Since nothing changes the work stops.
+
+Really we have _x_<sup>2</sup> as output for this network for all three images.
 
 
-## <a name="L3">Network training</a>
-To form matrix of synaptic weights it is necessary to calculate
-
-![Synaptic Weights](http://chart.apis.google.com/chart?cht=tx&chl={map_{ij}=\sum_{k=0}^{N}{x^k_ix^k_j}})
 
 
 
 
-The ratio of the momentum to the velocity is the relativistic mass, m.
-
-![f1](http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}})
-
-And the relativistic mass and the relativistic kinetic energy are related by the formula:
-
-![f2]
-
-Einstein wanted to omit the unnatural second term on the right-hand side, whose only purpose is to make the energy at rest zero, and to declare that the particle has a total energy, which obeys: ![f3] which is a sum of the rest energy ![f4] and the kinetic energy.
-
-[f2]: http://chart.apis.google.com/chart?cht=tx&chl=E_k=mc^2-m_0c^2
-[f3]: http://chart.apis.google.com/chart?cht=tx&chl=E=mc^2
-[f4]: http://chart.apis.google.com/chart?cht=tx&chl=m_0c^2
