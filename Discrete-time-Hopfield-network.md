@@ -24,9 +24,11 @@ There are many specific implementation of <a href="https://en.wikipedia.org/wiki
 1. Orthogonal network (see original description <a href="http://scholarsmine.mst.edu/cgi/viewcontent.cgi?article=2657&context=ele_comeng_facwork"><b>here</b></a>).
 
 ## <a name="L2">Network structure</a>
-We consider Hopfiled network for black/white image processing. Network contains number of neurons which is equal to number of pixels in image. Each neuron is connected with all other neurons and with it self. We consider binary image in <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_pm1.gif"/>.<br> notation: value -1 corresponds to the background (white) and value 1 corresponds to image (black).
+We consider Hopfiled network for black/white image processing. Network contains number of neurons which is equal to number of pixels in image. Each neuron is connected with all other neurons and with it self. We consider binary image in <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_pm1.gif"/> notation: value -1 corresponds to the background (white) and value 1 corresponds to image (black).
 
-Let us consider training set of _M_ images _x_<sup>i</sup>,(_i_=1,...,M) with _N_ pixels _x_<sup>i</sup><sub>j</sub>, (_i_=1,...,M, _j_=1,...,N). We can consider each image as vector with _N_ coordinates. It is evident that length of each image is ![Square root of _N_](http://chart.apis.google.com/chart?cht=tx&chl=\sqrt{N}):
+Let us consider training set of _M_ images _x_<sup>i</sup>,(_i_=1,...,M) with _N_ pixels _x_<sup>i</sup><sub>j</sub>, (_i_=1,...,M, _j_=1,...,N). We can consider each image as vector with _N_ coordinates. It is evident that length of each image is <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_sqrt_N.gif"/>:
+
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_length_x.gif"/>
 
 ![](http://chart.apis.google.com/chart?cht=tx&chl={||x||=\sqrt{\sum_{i=1}^N{(x_i)^2}}=\sqrt{\sum_{i=1}^N{(\pm%201)^2}}=\sqrt{\sum_{i=1}^N{1}}=\sqrt{N}})
 
@@ -34,16 +36,25 @@ Our purpose to find the image from the training set which is most similar to inp
 
 Let us use squared Euclidean distance as measure of dissimilarity. Since all images as vectors have the same length we can write
 
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_Eucledian.gif"/>
+
+
 ![](http://chart.apis.google.com/chart?cht=tx&chl={||x-x^k||^2=||x-x^k||^2=||x||^2+||x^k||^2-2(x,x^k)=2(N-(x,x^k)),})
 
-where ![](http://chart.apis.google.com/chart?cht=tx&chl={(a,b)}) is dot product (inner product) of vectors _a_ and _b_.
+where _(a,b)_ is dot product (inner product, scalar product) of vectors _a_ and _b_.
 It means that usage of squared Euclidean distance as measure of dissimilarity is equivalent to usage of dot product of two images as measure of similarity.
 
 Let us find updated image in form of linear combination of images from the training set with dot product of input image and training set image as weight of this combination:
 
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_usualUpdate.gif"/>
+
+
 ![Network updating](http://chart.apis.google.com/chart?cht=tx&chl={x'=\text{sgn}(\sum_{i=1}^N{(x,x^i)x^i),})
 
 where sign(_x_) is signum function:
+
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_Sign.gif"/>
+
 
 ![](http://chart.apis.google.com/chart?cht=tx&chl={sign(x)=1\text{%20if%20}x\geq0,sing(x)=-1\text{%20if%20}x<0})
 
