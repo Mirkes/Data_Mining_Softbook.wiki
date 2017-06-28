@@ -36,7 +36,7 @@ Let us use squared Euclidean distance as measure of dissimilarity. Since all ima
 
 <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_Eucledian.gif"/>
 
-where _(a,b)_ is dot product (inner product, scalar product) of vectors _a_ and _b_.
+where (_a,b_) is dot product (inner product, scalar product) of vectors _a_ and _b_.
 It means that usage of squared Euclidean distance as measure of dissimilarity is equivalent to usage of dot product of two images as measure of similarity.
 
 Let us find updated image in form of linear combination of images from the training set with dot product of input image and training set image as weight of this combination:
@@ -55,7 +55,9 @@ where matrix of synaptic weights contains elements
 
 <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_usual-weights.gif"/>
 
-This formula can be interpreted by several ways.
+This formula exactly corresponds to the  <a href="https://en.wikipedia.org/wiki/Hopfield_network#Hebbian_learning_rule_for_Hopfield_networks"><b>Hebbian rule</b></a> for a usual network.
+
+This formula can be interpreted by several ways. Sometimes this formula is interpreted as <a href="https://en.wikipedia.org/wiki/Hopfield_network#Neurons_attract_or_repel_each_other"><b>neurons attraction and repulsion.</b></a> In this case looks like reasonable to remove diagonal of matrix _W_: _w<sub>ii</sub>=0_ for all _i_.
 
 
 ## <a name="L3">Network training</a>
