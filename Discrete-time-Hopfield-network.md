@@ -43,17 +43,20 @@ Let us find updated image in form of linear combination of images from the train
 
 <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_usualUpdate.gif"/>
 
-
-![Network updating](http://chart.apis.google.com/chart?cht=tx&chl={x'=\text{sgn}(\sum_{i=1}^N{(x,x^i)x^i),})
-
 where sign(_x_) is signum function:
 
 <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_Sign.gif"/>
 
+After simple algebra we have
 
-![](http://chart.apis.google.com/chart?cht=tx&chl={sign(x)=1\text{%20if%20}x\geq0,sing(x)=-1\text{%20if%20}x<0})
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_usual-Deriving.gif"/>
 
-![](http://chart.apis.google.com/chart?cht=tx&chl={\text{sign}(x)=\left\{\begin{matrix}1&\text{if%20}x\geq%200\\-1&\text{if%20}x<0\end{matrix}\right})
+where matrix of synaptic weights contains elements
+
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_usual-weights.gif"/>
+
+This formula can be interpreted by several ways.
+
 
 ## <a name="L3">Network training</a>
 To form matrix of synaptic weights it is necessary to calculate
