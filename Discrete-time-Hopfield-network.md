@@ -17,6 +17,11 @@ To get source codes download file <a href="https://github.com/Mirkes/Data_Mining
 A Hopfield network is well known. For example Wikipedia provide following description of <a href="https://en.wikipedia.org/wiki/Hopfield_network"><b>Hopfield network</b></a>:
 "A Hopfield network is a form of recurrent artificial neural network popularized by John Hopfield in 1982, but described earlier by Little in 1974. Hopfield nets serve as content-addressable memory systems with binary threshold nodes. They are guaranteed to converge to a local minimum, but will sometimes converge to a false pattern (wrong local minimum) rather than the stored pattern (expected local minimum). Hopfield networks also provide a model for understanding human memory."
 
+There are many specific implementation of <a href="https://en.wikipedia.org/wiki/Hopfield_network"><b>Hopfield network</b></a>. In this software we implement three types:
+1. Classic network without diagonal elements with <a href="https://en.wikipedia.org/wiki/Hebbian_theory"><b>Hebbian rule</b></a>.
+1. Classic complete network (with diagonal elements) with <a href="https://en.wikipedia.org/wiki/Hebbian_theory"><b>Hebbian rule</b></a>.
+1. Orthogonal network (see original description <a href="http://scholarsmine.mst.edu/cgi/viewcontent.cgi?article=2657&context=ele_comeng_facwork"><b>here</b></a>).
+
 ## <a name="L2">Network structure</a>
 We consider Hopfiled network for black/white image processing. Network contains number of neurons which is equal to number of pixels in image. Each neuron is connected with all other neurons and with it self. We consider binary image in +1,-1 notation: value -1 corresponds to the background (white) and value 1 corresponds to image (black).
 
