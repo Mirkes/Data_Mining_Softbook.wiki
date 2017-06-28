@@ -24,7 +24,7 @@ There are many specific implementation of <a href="https://en.wikipedia.org/wiki
 1. Orthogonal network (see original description <a href="http://scholarsmine.mst.edu/cgi/viewcontent.cgi?article=2657&context=ele_comeng_facwork"><b>here</b></a>).
 
 ## <a name="L2">Network structure</a>
-We consider Hopfiled network for black/white image processing. Network contains number of neurons which is equal to number of pixels in image. Each neuron is connected with all other neurons and with it self. We consider binary image in +1,-1 notation: value -1 corresponds to the background (white) and value 1 corresponds to image (black).
+We consider Hopfiled network for black/white image processing. Network contains number of neurons which is equal to number of pixels in image. Each neuron is connected with all other neurons and with it self. We consider binary image in <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_pm1.gif"/>.<br> notation: value -1 corresponds to the background (white) and value 1 corresponds to image (black).
 
 Let us consider training set of _M_ images _x_<sup>i</sup>,(_i_=1,...,M) with _N_ pixels _x_<sup>i</sup><sub>j</sub>, (_i_=1,...,M, _j_=1,...,N). We can consider each image as vector with _N_ coordinates. It is evident that length of each image is ![Square root of _N_](http://chart.apis.google.com/chart?cht=tx&chl=\sqrt{N}):
 
