@@ -30,18 +30,13 @@ Let us consider training set of _M_ images _x_<sup>i</sup>,(_i_=1,...,M) with _N
 
 <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_length_x.gif"/>
 
-![](http://chart.apis.google.com/chart?cht=tx&chl={||x||=\sqrt{\sum_{i=1}^N{(x_i)^2}}=\sqrt{\sum_{i=1}^N{(\pm%201)^2}}=\sqrt{\sum_{i=1}^N{1}}=\sqrt{N}})
-
 Our purpose to find the image from the training set which is most similar to input image _x_. The simplest way is to calculate measure of similarity of _x_ with each image in training set and then find maximum. Alternative approach which looks like more biological is to transform image to received image that is more similar to "closest" image in training set.
 
 Let us use squared Euclidean distance as measure of dissimilarity. Since all images as vectors have the same length we can write
 
 <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_Eucledian.gif"/>
 
-
-![](http://chart.apis.google.com/chart?cht=tx&chl={||x-x^k||^2=||x-x^k||^2=||x||^2+||x^k||^2-2(x,x^k)=2(N-(x,x^k)),})
-
-where _(a,b)_ is dot product (inner product, scalar product) of vectors _a_ and _b_.
+where (a,b) is dot product (inner product, scalar product) of vectors _a_ and _b_.
 It means that usage of squared Euclidean distance as measure of dissimilarity is equivalent to usage of dot product of two images as measure of similarity.
 
 Let us find updated image in form of linear combination of images from the training set with dot product of input image and training set image as weight of this combination:
