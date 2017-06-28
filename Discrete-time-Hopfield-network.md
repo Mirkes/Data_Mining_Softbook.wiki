@@ -36,7 +36,7 @@ Let us use squared Euclidean distance as measure of dissimilarity. Since all ima
 
 <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_Eucledian.gif"/>
 
-where (a,b) is dot product (inner product, scalar product) of vectors _a_ and _b_.
+where _(a,b)_ is dot product (inner product, scalar product) of vectors _a_ and _b_.
 It means that usage of squared Euclidean distance as measure of dissimilarity is equivalent to usage of dot product of two images as measure of similarity.
 
 Let us find updated image in form of linear combination of images from the training set with dot product of input image and training set image as weight of this combination:
