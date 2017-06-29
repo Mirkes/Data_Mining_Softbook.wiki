@@ -1,4 +1,4 @@
-#k-means and k-medoids
+# k-means and k-medoids
 
 This software is a new version of <a href="http://www.math.le.ac.uk/people/ag153/homepage/KmeansKmedoids/Kmeans_Kmedoids.html"><b>applet</a>. There are two main differences:
 
@@ -11,7 +11,7 @@ To get source codes download file <a href="https://github.com/Mirkes/Data_Mining
 
 <b>Please cite as: E.M. Mirkes, _k_-means and _k_-medoids, University of Leicester, 2016 </b>
 
-##Content
+## Content
 
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L1"><b>_k_-means</a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L2"><b>_k_-medoids</a><br>
@@ -22,7 +22,7 @@ To get source codes download file <a href="https://github.com/Mirkes/Data_Mining
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L7"><b>&nbsp;&nbsp;&nbsp;&nbsp;Menu panel "Save/Load"</a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/k-means-and-k-medoids#L8"><b>&nbsp;&nbsp;&nbsp;&nbsp;Button "Save figure"</a>
 
-##<a name="L1"><a href="http://en.wikipedia.org/wiki/K-means_clustering#Standard_algorithm">_k_-means standard algorithm</a>
+## <a name="L1"><a href="http://en.wikipedia.org/wiki/K-means_clustering#Standard_algorithm">_k_-means standard algorithm</a>
 
 The most common algorithm uses an iterative refinement technique. Due to its ubiquity it is often called the <b><i>k</i>-means algorithm</b>; it is also referred to as <a href="http://en.wikipedia.org/wiki/Lloyd%27s_algorithm" title="Lloyd&#39;s algorithm"><b>Lloyd's algorithm</a>, particularly in the computer science community.
 
@@ -43,7 +43,7 @@ The algorithm is deemed to have converged when the assignments no longer change.
 
 <i>K</i>-means is a classical partitioning technique of clustering that clusters the data set of <i>n</i> objects into <i>k</i> clusters with <i>k</i> known <i>a priori</i>. A useful tool for determining <i>k</i> is the <a href="http://en.wikipedia.org/wiki/Silhouette_(clustering)"><b>silhouette</a>.
 
-##<a name="L2"></a><a href="http://en.wikipedia.org/wiki/K-medoids">_k_-medoids</a>
+## <a name="L2"></a><a href="http://en.wikipedia.org/wiki/K-medoids">_k_-medoids</a>
 
 The <b><i>k</i>-medoids algorithm</b> is a <a href="http://en.wikipedia.org/wiki/Data_clustering"><b>clustering</a> <a href="http://en.wikipedia.org/wiki/Algorithm">algorithm</a> related to the <a href="http://en.wikipedia.org/wiki/K-means"><b><i>k</i>-means</a> algorithm and the <a href="https://www.cs.cmu.edu/~yaser/ModeSeekingByMedoidShifts_SheikhKhanKanade2007.pdf"><b>medoidshift algorithm.</a> Both the <i>k</i>-means and <i>k</i>-medoids algorithms are partition (breaking the dataset up into groups). <i>K</i>-means attempts to minimize the total <a href="http://en.wikipedia.org/wiki/Mean_square_error"><b>squared error</a> for Euclidean distance or <a href="https://en.wikipedia.org/wiki/Average_absolute_deviation"><b> mean average deviation</a> for Manhattan distance, while <i>k</i>-medoids minimizes the sum of dissimilarities between points labeled to be in a cluster and a point designated as the center of that cluster. In contrast to the <i>k</i>-means algorithm, <i>k</i>-medoids chooses data points as centers (<a href="http://en.wikipedia.org/wiki/Medoids" title="Medoids">medoids</a> or exemplars).
 
@@ -65,7 +65,7 @@ Repeat alternating steps 2 and 3 until there is no change in the assignments.
 
 Another approach for Euclidean distance is usage of <a href="http://en.wikipedia.org/wiki/Voronoi_diagram"><b>Voronoi diagram</a>. In this case the best new medoid is the data point <i>o</i> associated to <i>m</i> which hasthe minimal distance to the mean of all points associated to <i>m</i>.
 
-##<a name="L3"></a>Brief user guide##
+## <a name="L3"></a>Brief user guide
 
 <table border=0><tr><td width=50%><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/kmeansMain.png" /></td> <td>
 The software contains four menu panels (top left), University of Leicester label (top right), work desk (center), the label of the Attribution 3.0 Creative Commons publication license (bottom left) and button "Save figure" (bottom right).<br><br>
@@ -80,7 +80,7 @@ To visit the web-site of the University of Leicester click on the University of 
 
 To read the Creative Commons publication license click on the bottom license panel.
 
-##<a name="L4"></a>"Data set"##
+## <a name="L4"></a>Data set
 
 <table><tbody><tr><td width=400>
 <img border="0" src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/kmeansDataset.png">
@@ -106,7 +106,7 @@ When you press the "Random" button several points are added on the work desk. Th
 
 The button "Erase all" fully clears the work desk. It removes all kinds of object: data points, centroids, test results, maps and so on.
 
-##<a name="L5"></a>"Execution"##
+## <a name="L5"></a>Execution
 
 <table><tbody><tr><td width=400>
 <img border="0" src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/kmeansExecution.png">
@@ -129,7 +129,7 @@ Before you can see the results, you should press the "Learn" button.
 
 After learning you can look at the results. If you want to edit centroids or the data set you should press the button "Unlearn".
 
-##<a name="L6"></a>"History viewer"##
+## <a name="L6"></a>History viewer
 
 <table><tbody><tr><td width=400>
 <img border="0" src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/kmeansHViewer.png">
@@ -160,7 +160,7 @@ sum of distances from the each data point to the nearest centroid
 
 The bottom row of the right part of panel contains six buttons. The leftmost button shows the first step. The second button moves to the previous step. The third button starts the slide show with some delay between steps. It goes always from the current step to the last one. During slide show the same button becomes a button stop. The fourth button moves to the next step. The fifth button shows the last step. The rightmost button allow to specify delay between slides. This delay can be selected between 10ms and 5s.
 
-##<a name="L7"></a>"Save/Load"##
+## <a name="L7"></a>Save/Load
 
 <table><tbody><tr><td width=400>
 <img border="0" src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/kmeansSaveLoad.png">
@@ -169,7 +169,7 @@ The bottom row of the right part of panel contains six buttons. The leftmost but
  </tr>
 </tbody></table>
 
-##<a name="L8"></a>Button "Save figures"##
+## <a name="L8"></a>Button "Save figures"
 
 This button allow saving of current state of work desk into graphic file. There are four formats to save figure:
 
