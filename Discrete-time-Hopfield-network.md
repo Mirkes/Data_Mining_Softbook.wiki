@@ -162,7 +162,8 @@ We can see that orthogonal network can restore any image from training set
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#U12"><b>Task book</b></a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#UTED"><b>Task edit dialog</b></a><br>
 
-<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#U"><b></b></a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#UDIS"><b>Default image set
+</b></a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#U"><b></b></a><br>
 
 ## <a name="U11">Main form</a>
@@ -218,18 +219,13 @@ There are three buttons to end editing process:
 <tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Plus32.png"/></td><td>Apply additive noise</td><td>Alt+A</td><td>For each item in image a random number with value between 0 and 1 is generated. If the value of a random number is less than the noise level, then the value of this pixel becomes 1. Otherwise, the value remains unchanged.</td></tr>
 <tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Minus32.png"/></td><td>Apply removing noise</td><td>Alt+R</td><td>For each item in image a random number with value between 0 and 1 is generated. If the value of a random number is less than the noise level, then the value of this pixel becomes -1. Otherwise, the value remains unchanged.</td></tr>
 <tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/PlusMinus32.png"/></td><td>Apply inverting noise</td><td>Alt+N</td><td>For each item in image a random number with value between 0 and 1 is generated. If the value of a random number is less than the noise level, then the value of this pixel change sign (1 transforms to -1 and -1 transforms to 1). Otherwise, the value remains unchanged.</td></tr>
-
 <tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Up32.png"/></td><td>Shift up</td><td>Alt+Up</td><td>Cyclically shift image up</td></tr>
-
 <tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Down32.png"/></td><td>Shift down</td><td>Alt+Down</td><td>Cyclically shift image down</td></tr>
-
 <tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Left32.png"/></td><td>Shift left</td><td>Alt+Left</td><td>Cyclically shift image left</td></tr>
-
 <tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Right32.png"/></td><td>Shift right</td><td>Alt+right</td><td>Cyclically shift image right</td></tr>
-
 </table>
 
+## <a name="UDIS">Default image set</a>
 
-UDIS Default image set
 
 UTBF  Task book file format
