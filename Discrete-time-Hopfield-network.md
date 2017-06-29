@@ -227,9 +227,9 @@ There are three buttons to end editing process:
 
 ## <a name="UDIS">Default image set</a>
 Default image set is not a part of application and can be changed by any text editor.
-Each image is square matrix with 10 rows and 10 columns. In files the vector representation of image is used. You can see number of each pixel in the following table
+Each image is square matrix with 10 rows and 10 columns. In files the vector representation of image is used. You can see number of each pixel in the table below.
 
-<table border="1">
+<table>
 <tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr>
 <tr><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td></tr>
 <tr><td>21</td><td>22</td><td>23</td><td>24</td><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td><td>30</td></tr>
@@ -240,5 +240,19 @@ Each image is square matrix with 10 rows and 10 columns. In files the vector rep
 <tr><td>71</td><td>72</td><td>73</td><td>74</td><td>75</td><td>76</td><td>77</td><td>78</td><td>79</td><td>80</td></tr>
 <tr><td>81</td><td>82</td><td>83</td><td>84</td><td>85</td><td>86</td><td>87</td><td>88</td><td>89</td><td>90</td></tr>
 <tr><td>91</td><td>92</td><td>93</td><td>94</td><td>95</td><td>96</td><td>97</td><td>98</td><td>99</td><td>100</td></tr>
+</table>
+
+In a file each pixel is coded by 0 or 1. As a result text representation of image is string of 100 zeros and ones. After this string and at least one space can be written commentary. In the example below letter is used as commentary.
+
+0000000000000001100000001010000001001000000100100000011110000001001000000100100000010010000000000000 A<br>
+0000000000000111000000010010000001001000000111000000010010000001001000000100100000011100000000000000 B<br>
+0000000000000011000000010010000001000000000100000000010000000001000000000100100000001100000000000000 C<br>
+
+Standard set of default images is depicted below
+
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_Collection.gif"/>
+
+You can select any image by double click of left mouse button or by tabulator key to choose image and then enter to select.
+
 
 UTBF  Task book file format
