@@ -209,8 +209,14 @@ There are three buttons to end editing process:
 
 <table border="1">
 <tr><td align="center">Tool bar icon</td><td>Menu item</td><td>Hot key</td><td width=60%>Description</td></tr>
-
 <tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Documents32.png"/></td><td>Select image from collection</td><td>Alt+S</td><td>Select image from <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#UDIS"><b>default image set</b></a>. Current state of editor will be lost.</td></tr>
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Undo32.png"/></td><td>Undo</td><td>Ctrl+Z</td><td>Remove all changes and restore original image</td></tr>
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Clear32.png"/></td><td>Clear image</td><td>Alt+C</td><td>Clear image. Empty image (completely white) is result.</td></tr>
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Invert32.png"/></td><td>Inverse image</td><td>Alt+I</td><td>Invert image by changing white points by black ones and black points by white ones.</td></tr>
+
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Open32.png"/></td><td></td><td>Alt+</td><td></td></tr>
+
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Open32.png"/></td><td></td><td>Alt+</td><td></td></tr>
 
 <tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Open32.png"/></td><td></td><td>Alt+</td><td></td></tr>
 
