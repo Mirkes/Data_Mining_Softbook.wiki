@@ -167,9 +167,8 @@ We can see that orthogonal network can restore any image from training set
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#N1"><b>Network</b></a><br>
 
 ## <a name="U11">Main form</a>
-<table border=0><tr><td><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_Main.gif" width=650/></td><td>
+<table border=0><tr><td width=70%><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_Main.gif"/></td><td>
 Main form consists of menu, tool bar and two tabs: 'Task book' and 'network'. The left figure shows main form with tab 'Task book'.
-
 </td></tr></table>
 ## <a name="U12">Task book</a>
 Task book consists of two sets of images: 'Training set' and 'Test set'. Training set contains images to train network and test set contains images to test network. Images from test set never used in network training.
