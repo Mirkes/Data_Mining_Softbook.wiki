@@ -65,6 +65,14 @@ This formula exactly corresponds to the  <a href="https://en.wikipedia.org/wiki/
 
 This formula can be interpreted by several ways. Sometimes this formula is interpreted as <a href="https://en.wikipedia.org/wiki/Hopfield_network#Neurons_attract_or_repel_each_other"><b>neurons attraction and repulsion.</b></a> 
 
+The map for three images presented in  
+
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_UsualTB.gif"/>
+
+is presented below. We can see that all images in training and test sets have wrong outputs.
+
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_UsualMAp.gif"/>
+
 ## <a name="L4">Training of usual network without self connection</a>
 
 if we interpret formula for weights of complete usual network as <a href="https://en.wikipedia.org/wiki/Hopfield_network#Neurons_attract_or_repel_each_other"><b>neurons attraction and repulsion</b></a> then it looks like reasonable to remove diagonal of matrix _W_: _w<sub>ii</sub>=0_ for all _i_. We call this network "usual without self connections". This network can be rewritten as
@@ -73,10 +81,18 @@ if we interpret formula for weights of complete usual network as <a href="https:
 
 Really in this network each neuron has more chances to change sign compared to usual complete network because for the positive signal we subtract big positive number and for negative signal we add big positive number. This network is included into most of text books and on-line tutorials.
 
+Map for the images presented in 
+
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_UsualTB.gif"/>
+
+is presented below. We can see that output of this network is the same as for complete network.
+
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_UsualWMAp.gif"/>
+
 ## <a name="L5">Network capacity</a>
 
 Usual network has restricted <a href="https://en.wikipedia.org/wiki/Hopfield_network#Capacity"><b>capasity:</b></a> network can recall approximately 0.14_N_ low correlated images. Requirement of low correlation is very important because
-t is easily demonstrate that for any big _N_ we can select three such images that at least one will be not recovered by usual and usual without self connection networks.
+t is easily demonstrate that for any big _N_ we can select three such images that at least one will be not recovered by usual and usual without self connection networks. The simplest examples are presented above but now we prove this for arbitrary big network.
 
 Let us take _N_>10, _N_/2<_K_<_N_-2. 
 
@@ -154,7 +170,13 @@ Let us check the work of developed network and use _x_<sup>_i_</sup> as input:
 
 <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_renorm_test.gif"/>.
 
-We can see that orthogonal network can restore any image from training set
+We can see that orthogonal network can restore any image from training set. To illustrate it we use the same three images as for two other networks:
+
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_OrthTB.gif"/>.
+
+Synaptic map of this network is presented below. If we compare this network with two other networks we can note huge difference.
+
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_OrthMAp.gif"/>.
 
 # <a name="U1">User guide</a>
 
@@ -304,16 +326,13 @@ There are tree button in tool bar, six menu items in the menu 'Network', and sev
 <tr><td align="center"></td><td>Usual network without self connection</td><td></td><td>Train <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#L4"><b>usual network without self connection</b></a> and test all images</td></tr>
 <tr><td align="center"></td><td>Usual complete network</td><td></td><td>Train <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#L3"><b>complete usual network</b></a> and test all images</td></tr>
 <tr><td align="center"></td><td>Orthogonal network</td><td></td><td>Train <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#L6"><b>orthogonal network</b></a> and test all images</td></tr>
-
 <tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Training32.png"/></td><td>Train network</td><td>Alt+T</td><td>Train network which is selected by one of the three previous menu items. Remove all effects of pruning.</td></tr>
-
 <tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Prune32.png"/></td><td>Prune network by value</td><td>Alt+V</td><td>Perform <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#NPV"><b>Prune network by value</b></a></td></tr>
-
 <tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Scalpel32.png"/></td><td>Prune network by radius</td><td>Alt+R</td><td>Perform <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#NPR"><b>pruning network by radius</b></a></td></tr>
-
 </table>
 
-
 ## <a name="NPV">Prune network by value</a>
+
+Pruning network by value assume the substitution zero for all weights with absolute value which is less than specified threshold
 
 ## <a name="NPR">Prune network by radius</a>
