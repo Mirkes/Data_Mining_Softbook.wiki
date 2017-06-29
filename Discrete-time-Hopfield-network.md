@@ -167,10 +167,12 @@ We can see that orthogonal network can restore any image from training set
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#N1"><b>Network</b></a><br>
 
 ## <a name="U11">Main form</a>
-<table border=0><tr><td width=80%><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_Main.gif"/></td><td>
+
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_Main.gif"/>
 Main form consists of menu, tool bar and two tabs: 'Task book' and 'network'. The left figure shows main form with tab 'Task book'.
-</td></tr></table>
+
 ## <a name="U12">Task book</a>
+
 Task book consists of two sets of images: 'Training set' and 'Test set'. Training set contains images to train network and test set contains images to test network. Images from test set never used in network training.
 
 In the figure above we can see three tasks with images A, B, and C in training set and with three images D, E, and F in the test set.
@@ -276,7 +278,8 @@ Two blocks of images can be written in arbitrary order. Each block contains name
 
 ## <a name="N1">Network</a>
 
-<table border="0"><tr><td width=80%><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_Network.gif"/></td><td>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_Network.gif"/>
+
 This software represents network as a figure (see left). Positive weights are depicted by green colour and negative values are presented by blue colour (greater value corresponds to more intensive colour). If you move mouse to one of the weight and weit 2-3 second the label appear near the mouse with information about this weight: number of column, number of row, and value of weight)
 
 Initially software generate random matrix of weights. It is a reason why map in left figure has so strange shape. Trained network usually has significantly more regular shape (see examples at the end of document).
@@ -287,7 +290,6 @@ It is very important to remember that
 1. Changing of network type cause immediate training.
 1. Any changing of network immediately cause test of all images in training and testing sets.
 1. Changing in task book do not cause any changing in network. To use new training set it is necessary to start network training.
-</td></tr></table>
 
 There are tree button in tool bar, six menu items in the menu 'Network', and several hot keys to work with network. Description of this tools is presented in table below.
 <table border="1">
