@@ -199,10 +199,10 @@ To create and modify task book you can use menu 'Task book', the nine left butto
 
 ## <a name="UTED">Task edit dialog</a>
 
-<table border=0><tr><td width=250><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_Edit.gif"/></td><td>
 Edit dialog serves to edit images. The simplest way is to click bu left mouse button to switch 'pixel' (real size of pixel is 10 by 10 physical pixels).
 There are several other ways to edit image. It can be done by menus 'Edit', 'Random noise', and 'Image shift', by three tool bars with the same names and by hot keys. Complete list of functions is presented in table below.
 
+<table border=0><tr><td width=250><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_Edit.gif"/></td><td>
 There are three buttons to end editing process:
 
 1. Save is default button and has hot key Enter. In mode of adding new task this button cause adding new task with current image from editor to active task set. In mode of editing of existent image this button cause substitution of original image by current image in editor.
@@ -278,11 +278,12 @@ Two blocks of images can be written in arbitrary order. Each block contains name
 
 ## <a name="N1">Network</a>
 
+This software represents network as a figure (see figure below). Positive weights are depicted by green colour and negative values are presented by blue colour (greater value corresponds to more intensive colour). If you move mouse to one of the weight and weit 2-3 second the label appear near the mouse with information about this weight: number of column, number of row, and value of weight)
+
 <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_Network.gif"/>
 
-This software represents network as a figure (see left). Positive weights are depicted by green colour and negative values are presented by blue colour (greater value corresponds to more intensive colour). If you move mouse to one of the weight and weit 2-3 second the label appear near the mouse with information about this weight: number of column, number of row, and value of weight)
 
-Initially software generate random matrix of weights. It is a reason why map in left figure has so strange shape. Trained network usually has significantly more regular shape (see examples at the end of document).
+Initially software generate random matrix of weights. It is a reason why map in figure above has so strange shape. Trained network usually has significantly more regular shape (see examples at the end of document).
 
 It is very important to remember that
 
