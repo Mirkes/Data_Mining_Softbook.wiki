@@ -172,9 +172,9 @@ Main form consists of menu, tool bar and two tabs: 'Task book' and 'network'. Th
 
 ## <a name="U12">Task book</a>
 Task book consists of two sets of images: 'Training set' and 'Test set'. Training set contains images to train network and test set contains images to test network. Images from test set never used in network training.
+</td></tr></table>
 
 In the figure above we can see three tasks with images A, B, and C in training set and with three images D, E, and F in the test set.
-</td></tr></table>
 
 Each task contains two images in black border and one number.The left image is input image. The right image is result of network processing, and the number is equal to number of different pixels in the left and right images. At the beginning software generate random matrix of weights. As a result images in the right part of each task looks like strange.
 
