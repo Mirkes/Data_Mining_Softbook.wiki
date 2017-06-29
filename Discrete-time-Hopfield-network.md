@@ -160,10 +160,11 @@ We can see that orthogonal network can restore any image from training set
 
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#U11"><b>Main form</b></a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#U12"><b>Task book</b></a><br>
-<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#UTED"><b>Task edit dialog</b></a><br>
-<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#UDIS"><b>Default image set
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#UTED">&nbsp;&nbsp;&nbsp;&nbsp;<b>Task edit dialog</b></a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#UDIS">&nbsp;&nbsp;&nbsp;&nbsp;<b>Default image set
 </b></a><br>
-<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#UTBF"><b>Task book file format</b></a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#UTBF">&nbsp;&nbsp;&nbsp;&nbsp;<b>Task book file format</b></a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#N1"><b>Network</b></a><br>
 
 ## <a name="U11">Main form</a>
 <table border=0><tr><td width=50%><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_Main.gif"/></td><td>
@@ -171,16 +172,13 @@ Main form consists of menu, tool bar and two tabs: 'Task book' and 'network'. Th
 
 ## <a name="U12">Task book</a>
 Task book consists of two sets of images: 'Training set' and 'Test set'. Training set contains images to train network and test set contains images to test network. Images from test set never used in network training.
-</td></tr></table>
+
 In the figure above we can see three tasks with images A, B, and C in training set and with three images D, E, and F in the test set.
+</td></tr></table>
 
 Each task contains two images in black border and one number.The left image is input image. The right image is result of network processing, and the number is equal to number of different pixels in the left and right images. At the beginning software generate random matrix of weights. As a result images in the right part of each task looks like strange.
 
 Task in blue frame is current task. In the figure above it is task with image F.
-
-
-
-
 
 To create and modify task book you can use menu 'Task book', the nine left buttons in toolbox or hot keys. All this possibilities are presented in the table below.
 <table border="1">
@@ -203,6 +201,7 @@ To create and modify task book you can use menu 'Task book', the nine left butto
 <table border=0><tr><td width=30%><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_Edit.gif"/></td><td>
 Edit dialog serves to edit images. The simplest way is to click bu left mouse button to switch 'pixel' (real size of pixel is 10 by 10 physical pixels).
 There are several other ways to edit image. It can be done by menus 'Edit', 'Random noise', and 'Image shift', by three tool bars with the same names and by hot keys. Complete list of functions is presented in table below.
+
 There are three buttons to end editing process:
 
 1. Save is default button and has hot key Enter. In mode of adding new task this button cause adding new task with current image from editor to active task set. In mode of editing of existent image this button cause substitution of original image by current image in editor.
@@ -244,11 +243,11 @@ Each image is square matrix with 10 rows and 10 columns. In files the vector rep
 <tr><td>91</td><td>92</td><td>93</td><td>94</td><td>95</td><td>96</td><td>97</td><td>98</td><td>99</td><td>100</td></tr>
 </table>
 
-In a file each pixel is coded by 0 or 1. As a result text representation of image is string of 100 zeros and ones. After this string and at least one space can be written commentary. In the example below letter is used as commentary (In file each image is written in one row but in the wiki representation each row is divided by 2).
+In a file each pixel is coded by 0 or 1. As a result text representation of image is string of 100 zeros and ones. After this string and at least one space can be written commentary. In the example below letter is used as commentary.
 
-0000000000000001100000001010000001001000000100100000011110000001001000000100100000010010000000000000 A<br>
-0000000000000111000000010010000001001000000111000000010010000001001000000100100000011100000000000000 B<br>
-0000000000000011000000010010000001000000000100000000010000000001000000000100100000001100000000000000 C<br>
+    0000000000000001100000001010000001001000000100100000011110000001001000000100100000010010000000000000 A<br>
+    0000000000000111000000010010000001001000000111000000010010000001001000000100100000011100000000000000 B<br>
+    0000000000000011000000010010000001000000000100000000010000000001000000000100100000001100000000000000 C<br>
 
 Standard set of default images is depicted below
 
@@ -258,33 +257,53 @@ You can select any image by double click of left mouse button or by tabulator ke
 
 ## <a name="UTBF">Task book file format</a>
 
-Task book file is created by command 'Save' in task book menu.
+Task book file is created by command 'Save' in task book menu. Usually these files have extension '.tbk'. This file can be used for two purposes: to provide quick download of previously prepared sets of images or to simply copy one or several images to <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#UDIS"><b>default image set</b>.</a> because text representation of images in these two files are the same.
 
+Structure of task book file is slightly more complicated:
 
+The first row contains number of pixels in each row (column).
 
+Two blocks of images can be written in arbitrary order. Each block contains name in the first row. There are two possible names: Train and Test. After this block header can be written one or greater rows with text representation of images (this representation is described in <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#UDIS"><b>default image set</b>.</a>). Example of file for task book presented in () is presented below:
 
-<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#UTBF"><b>Task book file format</b></a><br>
+    10
+    Train
+    0000000000000001100000001010000001001000000100100000011110000001001000000100100000010010000000000000
+    0000000000000111000000010010000001001000000111000000010010000001001000000100100000011100000000000000
+    0000000000000011000000010010000001000000000100000000010000000001000000000100100000001100000000000000
+    Test
+    0000000000000111000000010010000001001000000100100000010010000001001000000100100000011100000000000000
+    0000000000000111100000010000000001000000000111100000010000000001000000000100000000011110000000000000
+    0000000000000111100000010000000001000000000111100000010000000001000000000100000000010000000000000000
 
-## <a name="UTBF">Network</a>
+## <a name="N1">Network</a>
 
 <table border="0"><tr><td width=50%><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_Network.gif"/></td><td>
+This software represents network as a figure (see left). Positive weights are depicted by green colour and negative values are presented by blue colour (greater value corresponds to more intensive colour). If you move mouse to one of the weight and weit 2-3 second the label appear near the mouse with information about this weight: number of column, number of row, and value of weight)
+
+Initially software generate random matrix of weights. It is a reason why map in left figure has so strange shape. Trained network usually has significantly more regular shape (see examples at the end of document).
+
+It is very important to remember that
+
+1. Procedure of training network immediately remove any effects of pruning.
+1. Changing of network type cause immediate training.
+1. Any changing of network immediately cause test of all images in training and testing sets.
+1. Changing in task book do not cause any changing in network. To use new training set it is necessary to start network training.
 </td></tr></table>
 
-
-
+There are tree button in tool bar, six menu items in the menu 'Network', and several hot keys to work with network. Description of this tools is presented in table below.
 <table border="1">
 <tr><td align="center">Tool bar icon</td><td>Menu item</td><td>Hot key</td><td width=60%>Description</td></tr>
 
-<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Remove32.png"/></td><td></td><td>Alt+td><td></td></tr>
+<tr><td align="center"></td><td>Usual network without self connection</td><td></td><td>Train <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#L4"><b>usual network without self connection</b></a> and test all images</td></tr>
 
-<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Remove32.png"/></td><td></td><td>Alt+td><td></td></tr>
+<tr><td align="center"></td><td></td><td>Alt+</td><td>Train <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#L3"><b>complete usual network</b></a> and test all images</td></tr>
 
-<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Remove32.png"/></td><td></td><td>Alt+td><td></td></tr>
+<tr><td align="center"></td><td></td><td>Alt+</td><td>Train <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#L6"><b>orthogonal network</b></a> and test all images</td></tr>
 
-<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Remove32.png"/></td><td></td><td>Alt+td><td></td></tr>
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Remove32.png"/></td><td></td><td>Alt+</td><td></td></tr>
 
-<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Remove32.png"/></td><td></td><td>Alt+td><td></td></tr>
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Remove32.png"/></td><td></td><td>Alt+</td><td></td></tr>
 
-<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Remove32.png"/></td><td></td><td>Alt+td><td></td></tr>
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Remove32.png"/></td><td></td><td>Alt+</td><td></td></tr>
 
 </table>
