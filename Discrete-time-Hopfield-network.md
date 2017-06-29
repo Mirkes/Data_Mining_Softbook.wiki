@@ -160,8 +160,8 @@ We can see that orthogonal network can restore any image from training set
 
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#U11"><b>Main form</b></a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#U12"><b>Task book</b></a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#UTED"><b>Task edit dialog</b></a><br>
 
-<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#U"><b></b></a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#U"><b></b></a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#U"><b></b></a><br>
 
@@ -169,7 +169,7 @@ We can see that orthogonal network can restore any image from training set
 <table border=0><tr><td width=50%><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_Main.gif"/></td><td>
 Main form consists of menu, tool bar and two tabs: 'Task book' and 'network'. The left figure shows main form with tab 'Task book'.
 
-## <a name="U1">Task book</a>
+## <a name="U12">Task book</a>
 Task book consists of two sets of images: 'Training set' and 'Test set'. Training set contains images to train network and test set contains images to test network. Images from test set never used in network training.
 </td></tr></table>
 
@@ -188,23 +188,42 @@ To create and modify task book you can use menu 'Task book', the nine left butto
 <tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Edit32.png"/></td><td>Edit task</td><td>Enter</td><td>Open <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#UTED"><b>task edit dialog</b></a> to edit current image. In this case buttons 'Save' replace current tusk by result of editting but button 'Save as' save result of editting as separate image.</td></tr>
 <tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/UpB32.png"/></td><td>Move current task up</td><td>Alt+Up</td><td>This button can be used to change order of tasks. If you shift up the top task then this task become bottom one.</td></tr>
 <tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/DownB32.png"/></td><td>Move current task down</td><td>Alt+Down</td><td>This button can be used to change order of tasks. If you shift down the bottom task then this task become top one.</td></tr>
-
 <tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Swap32.png"/></td><td>Move current task to another set</td><td>Alt+Right</td><td>This command transfer current task to opposit set:
  If current task in training set then it is transferred to test set and vise versa.</td></tr>
-
 <tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Remove26.png"/></td><td>Remove current task</td><td>Delete</td><td>Remove current task.</td></tr>
-
 <tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Remove32.png"/></td><td>Remove all tasks</td><td>Alt+Delete</td><td>remove all tasks from the current task set (task set which contains current task).</td></tr>
-
 <tr><td align="center"></td><td>Exit</td><td>Alt+F4</td><td>Close application</td></tr>
+</table>
+
+## <a name="UTED">Task edit dialog</a>
+
+<table border=0><tr><td width=30%><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_Edit.gif"/></td><td>
+Edit dialog serves to edit images. The simplest way is to click bu left mouse button to switch 'pixel' (real size of pixel is 10 by 10 physical pixels).
+There are several other ways to edit image. It can be done by menus 'Edit', 'Random noise', and 'Image shift', by three tool bars with the same names and by hot keys. Complete list of functions is presented in table below.
+There are three buttons to end editing process:
+
+1. Save is default button and has hot key Enter. In mode of adding new task this button cause adding new task with current image from editor to active task set. In mode of editing of existent image this button cause substitution of original image by current image in editor.
+1. Save as cause end of editing process. In mode of adding new task this button cause adding new task with current image from editor to active task set. In mode of editing of existent image this button cause adding of current image in editor as separate task.
+1. Cancel cause end of editing process without saving. All changes will be lost.
+</td></tr></table>
+
+<table border="1">
+<tr><td align="center">Tool bar icon</td><td>Menu item</td><td>Hot key</td><td width=60%>Description</td></tr>
+
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Documents32.png"/></td><td>Select image from collection</td><td>Alt+S</td><td>Select image from <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#UDIS"><b>default image set</b></a>. Current state of editor will be lost.</td></tr>
+
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Open32.png"/></td><td></td><td>Alt+</td><td></td></tr>
+
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Open32.png"/></td><td></td><td>Alt+</td><td></td></tr>
+
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Open32.png"/></td><td></td><td>Alt+</td><td></td></tr>
+
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Open32.png"/></td><td></td><td>Alt+</td><td></td></tr>
+
 
 </table>
 
 
-
-
-
-
-UTED Task edit dialog
+UDIS Default image set
 
 UTBF  Task book file format
