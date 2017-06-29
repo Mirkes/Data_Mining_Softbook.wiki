@@ -4,7 +4,8 @@ This software is simple demonstration of Hopfield network. The main reason to cr
 
 To use software download and start file <a href="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/Hopfield.jar"><b>Hopfield.jar.</a><br>
 To use default image set download file <a href="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/DefaultImages10.dis"><b>DefaultImages10.dis.</a><br>
-To get source codes download file <a href="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/source.zip"><b>source.zip</a>
+To get source codes download file <a href="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/source.zip"><b>source.zip</a><br>
+Icons for buttons can be down loaded from folder <a href="https://github.com/Mirkes/Data_Mining_Softbook/tree/master/hopfield/icons"><b>icons</a>
 
 <b>Please cite as: E.M. Mirkes, Discrete time Hopfield network, University of Leicester, 2016 </b>
 
@@ -170,6 +171,10 @@ Main form consists of menu, tool bar and two tabs: 'Task book' and 'network'. Th
 
 ## <a name="U1">Task book</a>
 Task book consists of two sets of images: 'Training set' and 'Test set'. Training set contains images to train network and test set contains images to test network. Images from test set never used in network training.
-
-To create and modify task book you can use menu 'Task book', the nine left buttons in toolbox or hot keys
 </td></tr></table>
+
+To create and modify task book you can use menu 'Task book', the nine left buttons in toolbox or hot keys. All this possibilities are presented in the table below.
+<table border=1>
+<tr><td>Tool bar icon</td><td>Menu item</td><td>Hot key</td><td>Description</td></tr>
+<tr><td><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Open32.png"/></td><td></td><td>Alt+</td><td></td></tr>
+</table>
