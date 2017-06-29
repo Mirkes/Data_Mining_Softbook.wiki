@@ -173,8 +173,38 @@ Main form consists of menu, tool bar and two tabs: 'Task book' and 'network'. Th
 Task book consists of two sets of images: 'Training set' and 'Test set'. Training set contains images to train network and test set contains images to test network. Images from test set never used in network training.
 </td></tr></table>
 
+In the figure above we can see three tasks with images A, B, and C in training set and with three images D, E, and F in the test set.
+
+Each task contains two images in black border and one number.The left image is input image. The right image is result of network processing, and the number is equal to number of different pixels in the left and right images.
+
+Task in blue frame is current task. In the figure above it is task with image F.
+
 To create and modify task book you can use menu 'Task book', the nine left buttons in toolbox or hot keys. All this possibilities are presented in the table below.
 <table border="1">
-<tr><td align="center">Tool bar icon</td><td>Menu item</td><td>Hot key</td><td>Description</td></tr>
-<tr><td><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Open32.png"/></td><td></td><td>Alt+</td><td></td></tr>
+<tr><td align="center">Tool bar icon</td><td>Menu item</td><td>Hot key</td><td width=60%>Description</td></tr>
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Open32.png"/></td><td>Open task book</td><td>Alt+O</td><td>Open and load previously saved task book. Saved task book contains both training set and test set. File structure for saved task book is described in <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#UTBF"><b>Task book file format</b></a></td></tr>
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Save32.png"/></td><td>Save task book</td><td>Alt+S</td><td>Save current task book to file.Saved task book contains both training set and test set. File structure for saved task book is described in <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#UTBF"><b>Task book file format</b></a></td></tr>
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Add32.png"/></td><td>Add task</td><td>Alt+A</td><td>Open <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#UTED"><b>task edit dialog</b></a> with empty image. In this case buttons 'Save' and 'Save as' perform the same action.</td></tr>
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Edit32.png"/></td><td>Edit task</td><td>Enter</td><td>Open <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#UTED"><b>task edit dialog</b></a> to edit current image. In this case buttons 'Save' replace current tusk by result of editting but button 'Save as' save result of editting as separate image.</td></tr>
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/UpB32.png"/></td><td>Move current task up</td><td>Alt+Up</td><td>This button can be used to change order of tasks. If you shift up the top task then this task become bottom one.</td></tr>
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/DownB32.png"/></td><td>Move current task down</td><td>Alt+Down</td><td>This button can be used to change order of tasks. If you shift down the bottom task then this task become top one.</td></tr>
+
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Swap32.png"/></td><td>Move current task to another set</td><td>Alt+Right</td><td>This command transfer current task to opposit set:
+ If current task in training set then it is transferred to test set and vise versa.</td></tr>
+
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Remove26.png"/></td><td>Remove current task</td><td>Delete</td><td>Remove current task.</td></tr>
+
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Remove32.png"/></td><td>Remove all tasks</td><td>Alt+Delete</td><td>remove all tasks from the current task set (task set which contains current task).</td></tr>
+
+<tr><td align="center"></td><td>Exit</td><td>Alt+F4</td><td>Close application</td></tr>
+
 </table>
+
+
+
+
+
+
+UTED Task edit dialog
+
+UTBF  Task book file format
