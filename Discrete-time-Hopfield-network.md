@@ -174,7 +174,7 @@ Task book consists of two sets of images: 'Training set' and 'Test set'. Trainin
 </td></tr></table>
 
 To create and modify task book you can use menu 'Task book', the nine left buttons in toolbox or hot keys. All this possibilities are presented in the table below.
-<table border=1>
+<table border="1">
 <tr><td>Tool bar icon</td><td>Menu item</td><td>Hot key</td><td>Description</td></tr>
 <tr><td><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Open32.png"/></td><td></td><td>Alt+</td><td></td></tr>
 </table>
