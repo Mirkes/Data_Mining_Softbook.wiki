@@ -15,7 +15,7 @@ To get source codes download file <a href="https://github.com/Mirkes/Data_Mining
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#L4">&nbsp;&nbsp;&nbsp;&nbsp;<b>Training of usual network without self connection</b></a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#L5">&nbsp;&nbsp;&nbsp;&nbsp;<b>Network capacity</b></a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#L6">&nbsp;&nbsp;&nbsp;&nbsp;<b>Orthogonal network training</b></a><br>
-<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#L7">&nbsp;&nbsp;&nbsp;&nbsp;<b></b></a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#U1"><b>User guide</b></a><br>
 
 # <a name="L1">Theory</a>
 A Hopfield network is well known. For example Wikipedia provide following description of <a href="https://en.wikipedia.org/wiki/Hopfield_network"><b>Hopfield network</b></a>:
@@ -149,10 +149,16 @@ This set of vectors holds all specified conditions. Moreover,
 
 <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_renorm3.gif"/>.
 
-Let us check the work of developed net and use _x_<sup>_i_</sup> as input:
+Let us check the work of developed network and use _x_<sup>_i_</sup> as input:
 
 <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_renorm_test.gif"/>.
 
 We can see that orthogonal network can restore any image from training set
 
+# <a name="U1">User guide</a>
+
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#U11"><b>Main form</b></a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#L1"><b>Main form</b></a><br>
+
+## <a name="U1">Main form</a>
 
