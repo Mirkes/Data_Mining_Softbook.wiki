@@ -333,6 +333,18 @@ There are tree button in tool bar, six menu items in the menu 'Network', and sev
 
 ## <a name="NPV">Prune network by value</a>
 
-Pruning network by value assume the substitution zero for all weights with absolute value which is less than specified threshold
+Pruning network by value assume the substitution zero for all weights with absolute value which is less than specified threshold. To illustrate results of work of this procedure let us compare usual complete network before pruning (left column) and after pruning with threshold o.4 (right column).
+<table>
+<tr><td width=50%>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_PruneVBeforeTB.gif"/>
+</td><td>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_PruneVAfterTB.gif"/>
+</td></tr>
+<tr><td width=50%>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_PruneVBeforeMap.gif"/>
+</td><td>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_PruneVAfterMap.gif"/>
+</td></tr></table>
+
 
 ## <a name="NPR">Prune network by radius</a>
