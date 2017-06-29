@@ -17,6 +17,15 @@ Icons for buttons can be down loaded from folder <a href="https://github.com/Mir
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#L5">&nbsp;&nbsp;&nbsp;&nbsp;<b>Network capacity</b></a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#L6">&nbsp;&nbsp;&nbsp;&nbsp;<b>Orthogonal network training</b></a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#U1"><b>User guide</b></a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#U11">&nbsp;&nbsp;&nbsp;&nbsp;<b>Main form</b></a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#U12">&nbsp;&nbsp;&nbsp;&nbsp;<b>Task book</b></a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#UTED">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Task edit dialog</b></a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#UDIS">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Default image set
+</b></a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#UTBF">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Task book file format</b></a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#N1">&nbsp;&nbsp;&nbsp;&nbsp;<b>Network</b></a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#NPV">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Prune network by value</b></a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#NPR">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Prune network by radius</b></a><br>
 
 # <a name="L1">Theory</a>
 A Hopfield network is well known. For example Wikipedia provide following description of <a href="https://en.wikipedia.org/wiki/Hopfield_network"><b>Hopfield network</b></a>:
@@ -190,9 +199,6 @@ Synaptic map of this network is presented below. If we compare this network with
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#NPV">&nbsp;&nbsp;&nbsp;&nbsp;<b>Prune network by value</b></a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#NPR">&nbsp;&nbsp;&nbsp;&nbsp;<b>Prune network by radius</b></a><br>
 
-
-
-
 ## <a name="U11">Main form</a>
 
 <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_Main.gif"/>
@@ -348,7 +354,7 @@ Pruning network by value assume the substitution zero for all weights with absol
 ## <a name="NPR">Prune network by radius</a>
 
 This type of pruning allow us produce networks with local connections. This procedure substitute zero for weights of all connections if Manhattan distance between connected neurons is greater than specified threshold.
-To illustrate results of this procedure we present complete network for three images (top row) and results of pruning with several thresholds: 3 in the second row, 2 in the third row and 1 in the bottom row.
+To illustrate results of this procedure we present complete network for three images (top row) and results of pruning with several thresholds: 3 in the second row, 2 in the third row and 1 in the bottom row. We can see that all networks with threshold greater than 2 are the same as network before pruning but contains essentially less number of nonzero weights. Network with very local connections produce better result and the most local network is near perfect. This observation is correct for this set of images!
 <table><tr><td width=50%>
 <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_PruneVBeforeTB.gif"/>
 </td><td>
