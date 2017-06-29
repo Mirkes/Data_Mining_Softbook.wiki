@@ -197,7 +197,7 @@ To create and modify task book you can use menu 'Task book', the nine left butto
 
 ## <a name="UTED">Task edit dialog</a>
 
-<table border=0><tr><td width=30%><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_Edit.gif"/></td><td>
+<table border=0><tr><td width=50%><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_Edit.gif"/></td><td>
 Edit dialog serves to edit images. The simplest way is to click bu left mouse button to switch 'pixel' (real size of pixel is 10 by 10 physical pixels).
 There are several other ways to edit image. It can be done by menus 'Edit', 'Random noise', and 'Image shift', by three tool bars with the same names and by hot keys. Complete list of functions is presented in table below.
 
