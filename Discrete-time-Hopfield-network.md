@@ -367,7 +367,7 @@ To illustrate results of this procedure we present complete network for three im
 <tr><td>
 <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_PruneR1TB.gif"/>
 </td><td>
-<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_PruneR2Map.gif"/>
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_PruneR1Map.gif"/>
 </td></tr></table>
 
 
