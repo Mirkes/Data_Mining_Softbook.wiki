@@ -212,20 +212,20 @@ There are three buttons to end editing process:
 <tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Documents32.png"/></td><td>Select image from collection</td><td>Alt+S</td><td>Select image from <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#UDIS"><b>default image set</b></a>. Current state of editor will be lost.</td></tr>
 <tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Undo32.png"/></td><td>Undo</td><td>Ctrl+Z</td><td>Remove all changes and restore original image</td></tr>
 <tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Clear32.png"/></td><td>Clear image</td><td>Alt+C</td><td>Clear image. Empty image (completely white) is result.</td></tr>
-<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Invert32.png"/></td><td>Inverse image</td><td>Alt+I</td><td>Invert image by changing white points by black ones and black points by white ones.</td></tr>
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Invert32.png"/></td><td>Invert image</td><td>Alt+I</td><td>Invert image by changing white points by black ones and black points by white ones.</td></tr>
+<tr><td align="center"></td><td>Cancel editing</td><td>Escape</td><td>This menu item is the same as button 'Cancel': cause end of editing process without saving. All changes will be lost.</td></tr>
+<tr><td align="center"></td><td>Set noise level (0.1)</td><td>Alt+L</td><td>Set noise level to user selected value between 0 and 1. Current noise level is displayed in the menu item name instead of initial '0.1'. </td></tr>
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Plus32.png"/></td><td>Apply additive noise</td><td>Alt+A</td><td>For each item in image a random number with value between 0 and 1 is generated. If the value of a random number is less than the noise level, then the value of this pixel becomes 1. Otherwise, the value remains unchanged.</td></tr>
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Minus32.png"/></td><td>Apply removing noise</td><td>Alt+R</td><td>For each item in image a random number with value between 0 and 1 is generated. If the value of a random number is less than the noise level, then the value of this pixel becomes -1. Otherwise, the value remains unchanged.</td></tr>
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/PlusMinus32.png"/></td><td>Apply inverting noise</td><td>Alt+N</td><td>For each item in image a random number with value between 0 and 1 is generated. If the value of a random number is less than the noise level, then the value of this pixel change sign (1 transforms to -1 and -1 transforms to 1). Otherwise, the value remains unchanged.</td></tr>
 
-<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Open32.png"/></td><td></td><td>Alt+</td><td></td></tr>
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Up32.png"/></td><td>Shift up</td><td>Alt+Up</td><td>Cyclically shift image up</td></tr>
 
-<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Open32.png"/></td><td></td><td>Alt+</td><td></td></tr>
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Down32.png"/></td><td>Shift down</td><td>Alt+Down</td><td>Cyclically shift image down</td></tr>
 
-<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Open32.png"/></td><td></td><td>Alt+</td><td></td></tr>
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Left32.png"/></td><td>Shift left</td><td>Alt+Left</td><td>Cyclically shift image left</td></tr>
 
-<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Open32.png"/></td><td></td><td>Alt+</td><td></td></tr>
-
-<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Open32.png"/></td><td></td><td>Alt+</td><td></td></tr>
-
-<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Open32.png"/></td><td></td><td>Alt+</td><td></td></tr>
-
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Right32.png"/></td><td>Shift right</td><td>Alt+right</td><td>Cyclically shift image right</td></tr>
 
 </table>
 
