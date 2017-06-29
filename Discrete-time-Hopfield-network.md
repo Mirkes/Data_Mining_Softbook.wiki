@@ -165,8 +165,8 @@ We can see that orthogonal network can restore any image from training set
 </b></a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#UTBF">&nbsp;&nbsp;&nbsp;&nbsp;<b>Task book file format</b></a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#N1"><b>Network</b></a><br>
-<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#NVP"><b>pruning network by value</b></a><br>
-<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#NVR"><b>pruning network by radius</b></a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#NPV"><b>pruning network by value</b></a><br>
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#NPR"><b>pruning network by radius</b></a><br>
 
 
 
@@ -307,9 +307,9 @@ There are tree button in tool bar, six menu items in the menu 'Network', and sev
 
 <tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Training32.png"/></td><td>Train network</td><td>Alt+T</td><td>Train network which is selected by one of the three previous menu items. Remove all effects of pruning.</td></tr>
 
-<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Prune32.png"/></td><td>Prune network by value</td><td>Alt+V</td><td>Perform <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#NVP"><b>pruning network by value</b></a></td></tr>
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Prune32.png"/></td><td>Prune network by value</td><td>Alt+V</td><td>Perform <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#NPV"><b>pruning network by value</b></a></td></tr>
 
-<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Scalpel32.png"/></td><td>Prune network by radius</td><td>Alt+R</td><td>Perform <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#NVR"><b>pruning network by radius</b></a></td></tr>
+<tr><td align="center"><img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/hopfield/icons/Scalpel32.png"/></td><td>Prune network by radius</td><td>Alt+R</td><td>Perform <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#NPR"><b>pruning network by radius</b></a></td></tr>
 
 </table>
 
