@@ -9,6 +9,8 @@ Icons for buttons can be down loaded from folder <a href="https://github.com/Mir
 
 <b>Please cite as: E.M. Mirkes, Discrete time Hopfield network, University of Leicester, 2016 </b>
 
+Any suggestion for interface improvement and bug reports can be fixed in <a href="https://github.com/Mirkes/Data_Mining_Softbook/issues"><b>issues</b></a>
+
 ## Content
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#L1"><b>Theory</b></a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#L2">&nbsp;&nbsp;&nbsp;&nbsp;<b>Network structure</b></a><br>
@@ -26,6 +28,8 @@ Icons for buttons can be down loaded from folder <a href="https://github.com/Mir
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#N1">&nbsp;&nbsp;&nbsp;&nbsp;<b>Network</b></a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#NPV">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Prune network by value</b></a><br>
 <a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#NPR">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Prune network by radius</b></a><br>
+
+<a href="https://github.com/Mirkes/Data_Mining_Softbook/wiki/Discrete-time-Hopfield-network#E"><b>Example of possible student works</b></a><br>
 
 # <a name="L1">Theory</a>
 A Hopfield network is well known. For example Wikipedia provide following description of <a href="https://en.wikipedia.org/wiki/Hopfield_network"><b>Hopfield network</b></a>:
@@ -378,7 +382,6 @@ To illustrate results of this procedure we present complete network for three im
 
 # <a name="E">Examples of possible student works</a>
 In this section example of possible students mini project is described.
-## <a name="E1">Examples of possible student works</a>
 It is well known that usual network has <a href="https://en.wikipedia.org/wiki/Hopfield_network#Capacity"><b>capasity:</b></a> ~0.138_N_ weakly correlated images. In this software _N_=100. It means that network can recall 13 images.
 
 1. Found 10 more or less meaningful images which correctly recalled by all three version of network.
