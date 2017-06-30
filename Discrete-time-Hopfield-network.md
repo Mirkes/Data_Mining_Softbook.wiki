@@ -377,12 +377,12 @@ To illustrate results of this procedure we present complete network for three im
 </td></tr></table>
 
 # <a name="E">Examples of possible student works</a>
-In this section two examples of possible students mini project are described.
+In this section example of possible students mini project is described.
 ## <a name="E1">Examples of possible student works</a>
 It is well known that usual network has <a href="https://en.wikipedia.org/wiki/Hopfield_network#Capacity"><b>capasity:</b></a> ~0.138_N_ weakly correlated images. In this software _N_=100. It means that network can recall 13 images.
 
 1. Found 10 more or less meaningful images which correctly recalled by all three version of network.
-2. Estimate level of invert noise which do not destroy recalling
+2. Estimate level of inverting noise which do not destroy recalling for orthogonal network.
 3. Check performance of each network for pruning by value with thresholds 0.25, 0.5, 0.75.
 
 Possible solution.
@@ -394,6 +394,18 @@ It is essentially more difficult to find set of meaningful images but it is poss
 
 <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_E2.gif"/>
 
+To estimate level of invert noise which is not destroy image we copy each image to test set. To do this we double click image, add inverting noise and press 'Save as' button. If result of image processing is wrong then we have to reduce noise level, remove result of previous experiment, and repeat procedure. Example of such test is presented below.
 
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_E3.gif"/>
 
+We can see that for all images exclude second the higher level of noise (0.2) is acceptable but for the second image noise level 0.1 is acceptable only. Total answer is "For orthogonal network and selected set of images the noise level 0.1 is accepted (do not destroy correct recall).
+
+Number of wrong results of training images recalling is presented in the table below. We can see that for orthogonal network removing of 'low' weights is more destructive than for usual network. This observation can be easily explained if we compare synaptic maps of orthogonal network (left in the figure below) with complete usual network (right in the figure below). Both networks are pruned for level 0.75. We can see that orthogonal network has essentially less number of positive connections and does not have any negative connections. We can say that it is obvious case: more sophisticated model is more sensitive to damages and simpler model is usually more robust.
+
+<table><tr><td>Network</td><td>0.25</td><td>0.5</td><td>0.75</td></tr>
+<tr><td>Usual without self connection</td><td>0</td><td>6</td><td>4</td></tr>
+<tr><td>Usual complete</td><td>0</td><td>2</td><td>3</td></tr>
+<tr><td>Orthogonal</td><td>0</td><td>6</td><td>10</td></tr></table>
+
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_E4.gif"/>
 
