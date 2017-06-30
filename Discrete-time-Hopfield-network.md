@@ -376,5 +376,24 @@ To illustrate results of this procedure we present complete network for three im
 <img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_PruneR1Map.gif"/>
 </td></tr></table>
 
+# <a name="E">Examples of possible student works</a>
+In this section two examples of possible students mini project are described.
+## <a name="E1">Examples of possible student works</a>
+It is well known that usual network has <a href="https://en.wikipedia.org/wiki/Hopfield_network#Capacity"><b>capasity:</b></a> ~0.138_N_ weakly correlated images. In this software _N_=100. It means that network can recall 13 images.
+
+1. Found 10 more or less meaningful images which correctly recalled by all three version of network.
+2. Estimate level of invert noise which do not destroy recalling
+3. Check performance of each network for pruning by value with thresholds 0.25, 0.5, 0.75.
+
+Possible solution.
+It is easy to find random set which is satisfied conditions.
+
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_E1.gif"/>
+
+It is essentially more difficult to find set of meaningful images but it is possible. Example of different geometric ornaments is presented below.
+
+<img src="https://github.com/Mirkes/Data_Mining_Softbook/blob/master/Figures/H_E2.gif"/>
+
+
 
 
