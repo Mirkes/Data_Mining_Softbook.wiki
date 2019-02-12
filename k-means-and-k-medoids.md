@@ -26,7 +26,7 @@ To get source codes download file <a href="https://github.com/Mirkes/Data_Mining
 
 The most common algorithm uses an iterative refinement technique. Due to its ubiquity it is often called the <b><i>k</i>-means algorithm</b>; it is also referred to as <a href="http://en.wikipedia.org/wiki/Lloyd%27s_algorithm" title="Lloyd&#39;s algorithm"><b>Lloyd's algorithm</a>, particularly in the computer science community.
 
-Current version of software support two distances: <a href="https://en.wikipedia.org/wiki/Euclidean_distance"><b>Euclidean distance</a> or <b>L<sub>1</sub></b> and <a href="https://en.wikipedia.org/wiki/Taxicab_geometry"><b>Manhattan distance</a> or <b>L<sub>2</sub></b>.
+Current version of software support two distances: <a href="https://en.wikipedia.org/wiki/Euclidean_distance"><b>Euclidean distance</a> or <b>L<sub>2</sub></b> and <a href="https://en.wikipedia.org/wiki/Taxicab_geometry"><b>Manhattan distance</a> or <b>L<sub>1</sub></b>.
 
 Given an initial set of <i>k</i> means (centroids) <b>m</b><sub>1</sub><sup>(1)</sup>,…,<b>m</b><sub> <i>k</i></sub><sup>(1)</sup> (see below), the algorithm proceeds by alternating between two steps:
 
